@@ -39,6 +39,18 @@
       "sha256": "127b40fc7dec1a67409343021c9dbce76d466ed65761ebe8ac995de33f5ee8b7",
       "status": "Android 7 or newer; download and open the APK to install.",
       "installable_iphone_file": false
+    },
+    {
+      "asset": "HypeReader-iOS-1.0.0-UNSIGNED-device-archive.zip",
+      "platform": "iPhone / iPad",
+      "version": "1.0.0",
+      "kind": "unsigned_device_archive",
+      "group": "current",
+      "tag": "preview-2026-11-29.3",
+      "bytes": 1653485,
+      "sha256": "793e9e017dd8edabf94835ee2479aa565c3785dabacd93a3a6035495b10723e4",
+      "status": "Compiled iOS app in an Xcode archive; Apple signing required before installation.",
+      "installable_iphone_file": false
     }
   ],
   "download_policy": "current-only",

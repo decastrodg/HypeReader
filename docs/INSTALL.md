@@ -33,8 +33,13 @@ removing the installed app.
 
 ## iPhone / iPad
 
-A public iPhone/iPad installer, App Store download or TestFlight invitation is
-not available yet. This page will be updated when public installation is available.
+Download the **iOS build (signing required)** from the [downloads page](../README.md)
+to a Mac with Xcode. Extract the ZIP to obtain `HypeReader-iOS-unsigned.xcarchive`,
+which contains the compiled HypeReader app.
+
+This is an unsigned Xcode archive. It must be signed with an appropriate Apple
+provisioning profile before installation on an iPhone or iPad. Opening the ZIP
+on a phone does not install it. An App Store or TestFlight link is not available yet.
 
 ## Open your imagery
 

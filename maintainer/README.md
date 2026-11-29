@@ -2,8 +2,9 @@
 
 The application source repositories are private. This public repository contains
 installation guides and download metadata. Public release attachments must contain
-only the current Windows, Mac and Android application files and `SHA256SUMS`.
-Keep source ZIPs, unsigned developer archives, credentials and signing keys private.
+the current Windows, Mac and Android application files, the explicitly unsigned
+iOS app archive, and `SHA256SUMS`. Keep source ZIPs, credentials and signing keys
+private. Always label the iOS archive as requiring signing before installation.
 
 From the local delivery folder:
 

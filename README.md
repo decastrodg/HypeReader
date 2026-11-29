@@ -13,14 +13,14 @@ Choose your platform. These are the current preview builds.
 | Packager | Windows x64 | 1.4.0 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.3/HypeReader-Packager-1.4.0-Windows-x64.exe) |
 | Packager | macOS ARM64 | 1.4.0 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.3/HypeReader-Packager-1.4.0-macOS-arm64.zip) |
 | Mobile app | Android | 1.2.2 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.3/HypeReader-Mobile-1.2.2-debug.apk) |
-| Mobile app | iPhone / iPad | — | Public download not available yet |
+| Mobile app | iPhone / iPad | 1.0.0 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.3/HypeReader-iOS-1.0.0-UNSIGNED-device-archive.zip) |
 
 **Android:** download the APK on your phone, open it and follow the installation prompts.
 
 **Mac:** requires Apple Silicon and macOS 15 or newer.
 
-**iPhone/iPad:** a public installer, App Store download or TestFlight invitation
-is not available yet.
+**iPhone/iPad:** the iOS app is available as an Xcode archive. Apple signing is
+required before installing it on a phone. See the [iOS instructions](docs/INSTALL.md#iphone--ipad).
 
 [Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 

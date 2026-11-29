@@ -31,13 +31,24 @@ class ReleaseCatalogTest(unittest.TestCase):
         self.save(self.catalog)
         self.assertEqual(verify.verify(assets=self.root/'assets'),self.catalog)
 
+    def test_unsigned_ios_build_is_allowed_but_cannot_claim_to_be_installer(self):
+        data=copy.deepcopy(self.catalog)
+        item=data['assets'][0]
+        item.update(asset='HypeReader-iOS-UNSIGNED.zip',kind='unsigned_device_archive',platform='iPhone / iPad')
+        (self.root/'assets/current'/item['asset']).write_bytes(self.bytes)
+        self.save(data)
+        self.assertEqual(verify.verify(assets=self.root/'assets'),data)
+        item['installable_iphone_file']=True
+        self.save(data)
+        with self.assertRaises(ValueError):verify.verify()
+
     def test_modified_asset_fails_integrity_check(self):
         self.save(self.catalog)
         (self.root/'assets/current/example.apk').write_bytes(b'modified')
         with self.assertRaises(ValueError):verify.verify(assets=self.root/'assets')
 
     def test_invalid_publication_metadata_is_rejected(self):
-        changes=[{'kind':'source_archive'},{'kind':'unsigned_device_archive'},{'group':'legacy'},{'group':'../../outside'},{'asset':'../outside.apk'},
+        changes=[{'kind':'source_archive'},{'group':'legacy'},{'group':'../../outside'},{'asset':'../outside.apk'},
                  {'tag':'unexpected-release'},{'sha256':'not-a-checksum'},
                  {'installable_iphone_file':True},{'bytes':2*1024**3}]
         for change in changes:

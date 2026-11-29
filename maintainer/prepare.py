@@ -73,19 +73,19 @@ Choose your platform. These are the current preview builds.
 """
     labels={'executable':('Packager','Download for Windows'),
             'application_zip':('Packager','Download for Mac'),
-            'debug_apk':('Mobile app','Download for Android')}
+            'debug_apk':('Mobile app','Download for Android'),
+            'unsigned_device_archive':('Mobile app','Download iOS build (signing required)')}
     for item in catalog['assets']:
         if item['group']=='current' and item['kind'] in labels:
             software,label=labels[item['kind']]
             text+=f'| {software} | {item["platform"]} | {item["version"]} | {link(item,label)} |\n'
-    text+='| Mobile app | iPhone / iPad | — | Public download not available yet |\n'
     text+="""
 **Android:** download the APK on your phone, open it and follow the installation prompts.
 
 **Mac:** requires Apple Silicon and macOS 15 or newer.
 
-**iPhone/iPad:** a public installer, App Store download or TestFlight invitation
-is not available yet.
+**iPhone/iPad:** the iOS app is available as an Xcode archive. Apple signing is
+required before installing it on a phone. See the [iOS instructions](docs/INSTALL.md#iphone--ipad).
 
 [Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 
