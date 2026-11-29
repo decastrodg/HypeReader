@@ -1,0 +1,23 @@
+name: Report a problem
+description: Report a Packager or Mobile problem.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Software and version
+      description: For example, Android Mobile 1.2.2 or Mac Packager 1.4.0.
+    validations:
+      required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system and device
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and result
+      description: Explain what you opened, what happened, and what you expected. Keep private files and credentials out of the report.
+    validations:
+      required: true

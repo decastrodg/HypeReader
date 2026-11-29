@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/
+*.exe
+*.apk
+*.ipa
+*.zip
+*.keystore
+*.jks
+*.p12
+*.p8
+.env
+.env.*
