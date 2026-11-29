@@ -199,7 +199,7 @@
       "tag": "preview-2026-11-29.2",
       "bytes": 22366639,
       "sha256": "936b915fe7687ef5c924aa0288a953166b72a89cfb8c19b5630e066234d62b01",
-      "status": "Open-source code and synthetic tests; not an installer.",
+      "status": "Open-source code, synthetic tests and preserved original paper resources; not an installer.",
       "source_commit": "407dc4f8da55a3e2ca063f7c90c6b12a5d7929c3",
       "installable_iphone_file": false
     }

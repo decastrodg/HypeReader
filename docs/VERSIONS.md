@@ -11,7 +11,7 @@ Only files actually available locally are listed. Older builds are archival, not
 | Android | 1.2.2 | [HypeReader-Mobile-1.2.2-debug.apk](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-Mobile-1.2.2-debug.apk) | Development APK; debug key differs from the stored 1.2.1 APK; direct update not possible. |
 | iOS | 1.0.0 | [HypeReader-iOS-1.0.0-UNSIGNED-device-archive.zip](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-iOS-1.0.0-UNSIGNED-device-archive.zip) | Developer artifact only; NOT an installer; Apple signing and physical-phone testing pending. |
 | Windows / macOS source | 1.4.0 | [HypeReader-Packager-Source-1.4.0.zip](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-Packager-Source-1.4.0.zip) | Open-source code and synthetic tests; not an installer. |
-| Android / iOS source | Android 1.2.2; iOS 1.0.0 | [HypeReader-Mobile-Source-Android-1.2.2-iOS-1.0.0.zip](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-Mobile-Source-Android-1.2.2-iOS-1.0.0.zip) | Open-source code and synthetic tests; not an installer. |
+| Android / iOS source | Android 1.2.2; iOS 1.0.0 | [HypeReader-Mobile-Source-Android-1.2.2-iOS-1.0.0.zip](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-Mobile-Source-Android-1.2.2-iOS-1.0.0.zip) | Open-source code, synthetic tests and preserved original paper resources; not an installer. |
 
 ## Historical archive
 

@@ -164,7 +164,7 @@ def prepare(owner=None):
         git(root,'archive','--format=zip','--prefix='+name+'/','--output',str(target),'HEAD')
         catalog['assets'].append({'asset':filename,'platform':platform,'version':version,'kind':'source_archive','group':'current','tag':catalog['current_tag'],
             'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
-            'status':'Open-source code and synthetic tests; not an installer.','source_commit':commits[name],'installable_iphone_file':False})
+            'status':('Open-source code, synthetic tests and preserved original paper resources; not an installer.' if (root/'validation/paper-release-resources.json').exists() else 'Open-source code and synthetic tests; not an installer.'),'source_commit':commits[name],'installable_iphone_file':False})
     (HUB/'releases.json').write_text(json.dumps(catalog,indent=2)+'\n')
     for group in ['current','legacy']:
         lines=[item['sha256']+'  '+item['asset'] for item in catalog['assets'] if item['group']==group]
