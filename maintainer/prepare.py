@@ -28,11 +28,18 @@ def commit(root,message):
     # Preserve harmless imported trailing blank lines without changing application code.
     git(root,'-c','core.whitespace=-blank-at-eof','diff','--cached','--check')
     names=git(root,'ls-files',capture=True).splitlines()
+    paper=root/'validation/paper-release-resources.json'
+    preserved=json.loads(paper.read_text())['files'] if paper.exists() else {}
     for name in names:
         p=root/name
-        if p.suffix.lower() in {'.exe','.apk','.ipa','.zip','.jks','.keystore','.p12','.p8','.mobileprovision'}:
-            raise ValueError('Binary or signing material staged as source: '+name)
-        if p.stat().st_size>10*1024*1024:raise ValueError('Unexpectedly large source file: '+name)
+        entry=preserved.get(name)
+        original=bool(entry and p.stat().st_size==entry['bytes'] and hashlib.sha256(p.read_bytes()).hexdigest()==entry['sha256'])
+        if entry and not original:raise ValueError('Original paper resource changed: '+name)
+        if p.suffix.lower() in {'.jks','.keystore','.p12','.p8','.mobileprovision'}:
+            raise ValueError('Signing material staged as source: '+name)
+        if p.suffix.lower() in {'.exe','.apk','.ipa','.zip'} and not original:
+            raise ValueError('Binary staged as source: '+name)
+        if p.stat().st_size>10*1024*1024 and not original:raise ValueError('Unexpectedly large source file: '+name)
         try:text=p.read_text()
         except UnicodeError:continue
         if str(Path.home()) in text:raise ValueError('Machine-specific path staged: '+name)

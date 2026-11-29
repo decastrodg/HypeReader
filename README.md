@@ -10,10 +10,10 @@ These builds are previews. Choose your platform below. Files appear under
 
 | Software | Platform | Version | Download / availability |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.4.0 | [HypeReader-Packager-1.4.0-Windows-x64.exe](https://github.com/decastrodouglas/HypeReader/releases/download/preview-2026-11-29.1/HypeReader-Packager-1.4.0-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.4.0 | [HypeReader-Packager-1.4.0-macOS-arm64.zip](https://github.com/decastrodouglas/HypeReader/releases/download/preview-2026-11-29.1/HypeReader-Packager-1.4.0-macOS-arm64.zip) |
-| Mobile app | Android | 1.2.2 | [HypeReader-Mobile-1.2.2-debug.apk](https://github.com/decastrodouglas/HypeReader/releases/download/preview-2026-11-29.1/HypeReader-Mobile-1.2.2-debug.apk) |
-| Mobile app | iPhone / iPad | 1.0.0 | [Build from the iOS source](https://github.com/decastrodouglas/HypeReader-Mobile/tree/main/ios); Apple signing required |
+| Packager | Windows x64 | 1.4.0 | [HypeReader-Packager-1.4.0-Windows-x64.exe](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-Packager-1.4.0-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.4.0 | [HypeReader-Packager-1.4.0-macOS-arm64.zip](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-Packager-1.4.0-macOS-arm64.zip) |
+| Mobile app | Android | 1.2.2 | [HypeReader-Mobile-1.2.2-debug.apk](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.2/HypeReader-Mobile-1.2.2-debug.apk) |
+| Mobile app | iPhone / iPad | 1.0.0 | [Build from the iOS source](https://github.com/decastrodg/HypeReader-Mobile/tree/main/ios); Apple signing required |
 
 **Android:** the current APK is debug signed. Its certificate differs from the
 stored 1.2.1 build, so it cannot directly update that installation. Preserve your
@@ -49,5 +49,5 @@ HypeReader source is MIT licensed. Third-party libraries and mission data retain
 their own license terms. This hub does not contain original satellite datasets.
 
 <!-- related-repositories:start -->
-[HypeReader](https://github.com/decastrodouglas/HypeReader) | [HypeReader-Packager](https://github.com/decastrodouglas/HypeReader-Packager) | [HypeReader-Mobile](https://github.com/decastrodouglas/HypeReader-Mobile)
+[HypeReader](https://github.com/decastrodg/HypeReader) | [HypeReader-Packager](https://github.com/decastrodg/HypeReader-Packager) | [HypeReader-Mobile](https://github.com/decastrodg/HypeReader-Mobile)
 <!-- related-repositories:end -->
