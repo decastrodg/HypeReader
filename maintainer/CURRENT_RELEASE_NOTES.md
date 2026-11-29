@@ -16,3 +16,5 @@ distribution. Physical-iPhone validation remains pending.
 Source archives include tiny synthetic fixtures and selected ECC development
 guides. Original satellite downloads, app signing keys and personal data are not
 included. See SHA256SUMS and the source repositories for build/testing details.
+
+Repository portability update: checksum-verified text files are now checked out with LF on Windows, macOS and Linux. The source archives include this Git configuration fix. Application source and installer bytes are unchanged; the earlier preview remains available.

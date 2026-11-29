@@ -124,6 +124,14 @@ their own license terms. This hub does not contain original satellite datasets.
         for item in catalog['assets']:
             if item['group']==group:versions+=f'| {item["platform"]} | {item["version"]} | {link(item)} | {item["status"]} |\n'
         versions+='\n'
+    if catalog.get('previous_preview_tags'):
+        versions+='## Earlier preview snapshots\n\n'
+        for tag in catalog['previous_preview_tags']:
+            if owner:
+                versions+=f'- [{tag}](https://github.com/{owner}/HypeReader/releases/tag/{tag})\n'
+            else:
+                versions+='- '+tag+'\n'
+        versions+='\nEarlier preview files are preserved unchanged. Use the current preview for the latest source-repository fixes.\n\n'
     versions+='Use the SHA256SUMS attached to each release to check file integrity. An unversioned Windows build is explicitly labeled; no version is guessed. Historical binaries may retain older interfaces and branding.\n'
     (HUB/'docs').mkdir(exist_ok=True)
     (HUB/'docs/VERSIONS.md').write_text(versions)
