@@ -11,3 +11,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python maintainer/verify.py
+      - run: python -m unittest discover -s maintainer -p 'test*.py'

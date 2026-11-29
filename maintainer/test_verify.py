@@ -1,0 +1,55 @@
+import copy
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+import verify
+
+
+class ReleaseCatalogTest(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root=Path(self.temp.name)
+        self.original_hub=verify.HUB
+        self.addCleanup(setattr,verify,'HUB',self.original_hub)
+        verify.HUB=self.root
+        self.bytes=b'controlled test artifact'
+        self.catalog={'current_tag':'preview-test','legacy_tag':'archive-test','assets':[
+            {'asset':'example.apk','group':'current','tag':'preview-test',
+             'bytes':len(self.bytes),'sha256':hashlib.sha256(self.bytes).hexdigest(),
+             'installable_iphone_file':False}]}
+        folder=self.root/'assets/current';folder.mkdir(parents=True)
+        (folder/'example.apk').write_bytes(self.bytes)
+
+    def save(self,value):
+        (self.root/'releases.json').write_text(json.dumps(value))
+
+    def test_matching_asset_is_accepted(self):
+        self.save(self.catalog)
+        self.assertEqual(verify.verify(assets=self.root/'assets'),self.catalog)
+
+    def test_modified_asset_fails_integrity_check(self):
+        self.save(self.catalog)
+        (self.root/'assets/current/example.apk').write_bytes(b'modified')
+        with self.assertRaises(ValueError):verify.verify(assets=self.root/'assets')
+
+    def test_invalid_publication_metadata_is_rejected(self):
+        changes=[{'group':'../../outside'},{'asset':'../outside.apk'},
+                 {'tag':'unexpected-release'},{'sha256':'not-a-checksum'},
+                 {'installable_iphone_file':True},{'bytes':2*1024**3}]
+        for change in changes:
+            with self.subTest(change=change):
+                data=copy.deepcopy(self.catalog);data['assets'][0].update(change)
+                self.save(data)
+                with self.assertRaises(ValueError):verify.verify()
+
+    def test_duplicate_asset_is_rejected(self):
+        data=copy.deepcopy(self.catalog);data['assets']*=2
+        self.save(data)
+        with self.assertRaises(ValueError):verify.verify()
+
+
+if __name__=='__main__':unittest.main()

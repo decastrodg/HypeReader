@@ -43,6 +43,10 @@ def main():
     if not owner:raise RuntimeError('GitHub owner is required before publishing.')
     if not shutil.which('gh'):raise RuntimeError('Install GitHub CLI and run gh auth login first; never put tokens in this repository.')
     gh('auth','status','--hostname','github.com')
+    actor=gh('api','user','--jq','.login',capture=True).stdout.strip()
+    owner_type=gh('api','users/'+owner,'--jq','.type',capture=True).stdout.strip()
+    if owner_type=='User' and actor.casefold()!=owner.casefold():
+        raise RuntimeError('GitHub is signed in as '+actor+', but the requested owner is '+owner+'. No repositories were created.')
     # Refuse all existing names before creating anything; never overwrite an existing project.
     for item in config['repositories']:
         full=owner+'/'+item['name']
