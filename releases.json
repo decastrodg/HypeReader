@@ -197,10 +197,10 @@
       "kind": "source_archive",
       "group": "current",
       "tag": "preview-2026-11-29.2",
-      "bytes": 22366628,
-      "sha256": "3632f4afcf86d025704ffac0d15fed862ed886b3e27d8065642e89c24c518ccb",
+      "bytes": 22366639,
+      "sha256": "936b915fe7687ef5c924aa0288a953166b72a89cfb8c19b5630e066234d62b01",
       "status": "Open-source code and synthetic tests; not an installer.",
-      "source_commit": "25ac77768a93f52f9ca10d321e93d5cb12304269",
+      "source_commit": "407dc4f8da55a3e2ca063f7c90c6b12a5d7929c3",
       "installable_iphone_file": false
     }
   ],
