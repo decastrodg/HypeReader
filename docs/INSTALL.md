@@ -1,49 +1,54 @@
 # Install HypeReader
 
-Open this repository's Releases section and choose a file from the current
-development preview. The version catalog separates current previews from older
-archival builds. Do not use GitHub's automatically generated source ZIP as an
-installer.
+Choose your platform on the [downloads page](../README.md). Download the app file,
+rather than GitHub’s automatically generated source-code ZIP.
 
 ## Windows Packager
 
-Download the Windows x64 `.exe`. This is the desktop converter for supported
-original imagery. It includes its Python runtime; users do not install Python.
-The current executable is unsigned and awaits a native Windows launch check.
+Download the Windows `.exe` and open it. Python is included.
+The current preview is unsigned; see [build status](STATUS.md).
 
 ## Mac Packager
 
-Download the macOS ARM64 ZIP, extract it and open HypeReader Packager.app. The
-current build requires an Apple Silicon Mac with macOS 15 or newer. It is locally
-ad-hoc signed and not notarized. Python and the scientific runtime are bundled.
+Download the Mac ZIP, extract it and open **HypeReader Packager.app**.
+Requires an Apple Silicon Mac with macOS 15 or newer. Python is included.
+This preview is not notarized; see [build status](STATUS.md).
 
 ## Android Mobile
 
-Download the current debug APK to a compatible Android phone (Android 7 or newer).
-Android may request permission for the application you use to open the APK to
-install it. This is a development build, not a Google Play release.
+Requires Android 7 or newer.
 
-The current debug certificate differs from the stored 1.2.1 APK, so it cannot
-directly update that installation. Keep the existing app/data while arranging a
-proper signing or migration approach. Do not delete an installed app just to try
-an update that Android rejects.
+1. Download the Android APK on your phone.
+2. Open the downloaded file.
+3. If Android asks, allow your browser or file manager to install this app.
+4. Follow the installation prompts, then open HypeReader.
+
+### If Android says “App not installed”
+
+If you already have HypeReader, the installed copy may use a different signing
+key. Save your packages and exported files outside the app before removing the
+previous installation and installing the current APK. Uninstalling an app can
+erase its stored data. If you cannot back up your files, report the error before
+removing the installed app.
 
 ## iPhone / iPad
 
-There is currently no signed IPA or TestFlight invitation. The iOS source can be
-opened on a Mac in Xcode from HypeReader-Mobile/ios/HypeReader.xcodeproj. Select an
-Apple signing team and your connected phone before running it. The explicitly
-UNSIGNED archive is a developer artifact and will not install by opening it on
-an iPhone. See the mobile source repository's build instructions.
+An App Store or TestFlight download is not available yet. Installation requires
+a Mac with Xcode:
 
-## Open data in the mobile apps
+1. Open `ios/HypeReader.xcodeproj` from the [Mobile source repository](https://github.com/decastrodg/HypeReader-Mobile).
+2. Select your Apple signing team and connect your iPhone.
+3. Select the phone in Xcode and run the app.
 
-Convert the original scene with the desktop Packager first. Copy one complete
-processed product folder to the phone, keeping metadata.json, its MHC cube and
-any PNG/geolocation companions together. Choose Open package folder in the app.
-The mobile viewer does not directly import original NetCDF, ENVI or per-band
-satellite downloads.
+The unsigned archive in the developer downloads cannot be installed directly on
+an iPhone. See the [iOS build guide](https://github.com/decastrodg/HypeReader-Mobile/tree/main/ios).
 
-Tap a pixel for its spectrum. Choose display bands separately from the spectral
-range. GPS shows the reported phone position only when valid coordinates and
-dataset coverage allow it; a test crop might not cover your current location.
+## Open your imagery
+
+Convert the original scene with the desktop Packager first. Copy the complete
+output folder to your phone, keeping `metadata.json`, the MHC cube and any
+PNG/geolocation files together. Choose **Open package folder** in the app.
+
+Tap a pixel for its spectrum. Choose the display bands separately from the
+spectral range. GPS can show your position on the image when the package contains
+valid coordinates and covers your location.

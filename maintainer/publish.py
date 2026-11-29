@@ -22,7 +22,7 @@ def main():
     parser.add_argument('--owner',help='GitHub username or organization; no password/token arguments')
     modes=parser.add_mutually_exclusive_group()
     modes.add_argument('--prepare-only',action='store_true',help='Local snapshots and documentation only')
-    modes.add_argument('--publish',action='store_true',help='Create public repositories, push source and publish preview/legacy releases')
+    modes.add_argument('--publish',action='store_true',help='Create public repositories, push source and publish the current preview')
     args=parser.parse_args()
     if not args.prepare_only and not args.publish:
         data=verify(workspace=True,assets=BASE/'release-assets')
@@ -62,7 +62,6 @@ def main():
         state['created_repositories'].append('https://github.com/'+full)
         state_file.write_text(json.dumps(state,indent=2)+'\n')
     for group,tag,title,notes in [
-        ('legacy',catalog['legacy_tag'],'Older HypeReader builds - archive only','LEGACY_RELEASE_NOTES.md'),
         ('current',catalog['current_tag'],'HypeReader development downloads - 2026-11-29','CURRENT_RELEASE_NOTES.md')]:
         folder=BASE/'release-assets'/group
         files=[folder/i['asset'] for i in catalog['assets'] if i['group']==group]+[folder/'SHA256SUMS']
@@ -70,7 +69,7 @@ def main():
            '--latest=false','--title',title,'--notes-file',str(HUB/'maintainer'/notes),*[str(f) for f in files])
         state['published_releases'].append('https://github.com/'+owner+'/HypeReader/releases/tag/'+tag)
         state_file.write_text(json.dumps(state,indent=2)+'\n')
-    print('Published the three repositories and both preview/archive releases. See publication-result.json.')
+    print('Published the three repositories and the current preview release. See publication-result.json.')
     return 0
 
 

@@ -12,5 +12,8 @@ build/test paths and matching tiny fixture snapshots are checked separately.
 Successful compilation or simulated location checks are not physical-device or
 field-accuracy validation. TestFlight/App Store publication has not occurred.
 
-The preview release notes retain these limits. Historical files in the legacy
-release were not revalidated in this split and may contain older bugs or branding.
+The Android download is a debug-signed preview. Some earlier installations use a
+different signing key; see [Android installation troubleshooting](INSTALL.md#if-android-says-app-not-installed).
+
+Only current downloads are public. Older build files are kept in the maintainer’s
+local archive.

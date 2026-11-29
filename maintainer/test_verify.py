@@ -37,7 +37,7 @@ class ReleaseCatalogTest(unittest.TestCase):
         with self.assertRaises(ValueError):verify.verify(assets=self.root/'assets')
 
     def test_invalid_publication_metadata_is_rejected(self):
-        changes=[{'group':'../../outside'},{'asset':'../outside.apk'},
+        changes=[{'group':'legacy'},{'group':'../../outside'},{'asset':'../outside.apk'},
                  {'tag':'unexpected-release'},{'sha256':'not-a-checksum'},
                  {'installable_iphone_file':True},{'bytes':2*1024**3}]
         for change in changes:

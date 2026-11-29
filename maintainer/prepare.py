@@ -64,82 +64,71 @@ def related(root,owner):
 
 def render(catalog):
     owner=catalog['owner']
-    def link(item):
+    def link(item,label=None):
+        label=label or item['asset']
         if owner:
             url=f'https://github.com/{owner}/HypeReader/releases/download/{item["tag"]}/{quote(item["asset"])}'
-            return f'[{item["asset"]}]({url})'
+            return f'[{label}]({url})'
         return '`'+item['asset']+'`'
-    text='''# HypeReader
+    text="""# HypeReader
 
-Download the desktop Packager and native mobile viewers. Use the Packager to
-convert supported original imagery, then open the exported package in the phone app.
+Turn satellite and airborne imagery into packages you can explore on your phone.
+Use **HypeReader Packager** on your computer to prepare the data, then open the
+package in **HypeReader Mobile** to view the image, inspect spectra and use GPS.
 
-## Current development downloads
+## Downloads
 
-These builds are previews. Choose your platform below. Files appear under
-**Releases** when published; source-code ZIPs are for developers, not installers.
+Choose your platform. These are the current preview builds.
 
-| Software | Platform | Version | Download / availability |
+| Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-'''
-    labels={'executable':'Packager','application_zip':'Packager','debug_apk':'Mobile app'}
+"""
+    labels={'executable':('Packager','Download for Windows'),
+            'application_zip':('Packager','Download for Mac'),
+            'debug_apk':('Mobile app','Download for Android')}
     for item in catalog['assets']:
         if item['group']=='current' and item['kind'] in labels:
-            text+=f'| {labels[item["kind"]]} | {item["platform"]} | {item["version"]} | {link(item)} |\n'
-    ios_url=f'https://github.com/{owner}/HypeReader-Mobile/tree/main/ios' if owner else None
-    ios_link=f'[Build from the iOS source]({ios_url})' if ios_url else 'Build from HypeReader-Mobile / ios'
-    text+=f'| Mobile app | iPhone / iPad | 1.0.0 | {ios_link}; Apple signing required |\n'
-    text+='''
-**Android:** the current APK is debug signed. Its certificate differs from the
-stored 1.2.1 build, so it cannot directly update that installation. Preserve your
-existing app and data while arranging an appropriate migration.
+            software,label=labels[item['kind']]
+            text+=f'| {software} | {item["platform"]} | {item["version"]} | {link(item,label)} |\n'
+    text+='| Mobile app | iPhone / iPad | 1.0.0 | Xcode installation; [instructions](docs/INSTALL.md#iphone--ipad) |\n'
+    text+="""
+**Android:** download the APK on your phone, open it and follow the installation prompts.
 
-**iPhone:** there is no directly installable IPA or TestFlight link yet. An
-explicitly UNSIGNED archive is provided under developer files only; it cannot
-be installed by downloading it on an iPhone.
+**Mac:** requires Apple Silicon and macOS 15 or newer.
 
-The Windows build is unsigned and awaits a native Windows launch check. The Mac
-ARM64 app targets macOS 15+; it is ad-hoc signed and not notarized. See the
-[installation guide](docs/INSTALL.md) and [known limits](docs/STATUS.md).
+**iPhone/iPad:** installation currently requires a Mac with Xcode. An App Store
+or TestFlight download is not available yet.
 
-## Versions and source
+[Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 
-- [All available current and historical files](docs/VERSIONS.md).
-- **HypeReader-Packager:** open-source Windows and Mac code in one repository.
-- **HypeReader-Mobile:** open-source native Android and iOS code in one repository.
-- [Supported input layouts](docs/SUPPORTED_DATA.md).
+## Use your data
 
-For scientific work, retain original data. MHC quantization is not lossless.
-Wavelengths, calibration and coordinates must be valid for meaningful analysis.
+1. Open your imagery in the desktop Packager and create a mobile package.
+2. Copy the complete output folder to your phone.
+3. Open the package folder in the mobile app and tap the image to inspect a spectrum.
 
-## Report a problem
+## Source code
 
-Use this repository's Issues tab. Include the software version, operating system,
-source format and steps to reproduce the problem. Large/private satellite files
-and signing credentials do not belong in an issue.
+- [Packager: Windows and macOS](https://github.com/OWNER/HypeReader-Packager).
+- [Mobile: Android and iOS](https://github.com/OWNER/HypeReader-Mobile).
+- [Current source archives and developer files](docs/VERSIONS.md).
+
+## Help
+
+[Report a problem](https://github.com/OWNER/HypeReader/issues) with the app version,
+operating system and steps to reproduce it.
 
 ## License
 
 HypeReader source is MIT licensed. Third-party libraries and mission data retain
-their own license terms. This hub does not contain original satellite datasets.
-'''
-    if not owner:text='> Publication pending: the GitHub owner has not been configured. Listed filenames are prepared local assets.\n\n'+text
+their own license terms.
+""".replace('OWNER',owner or 'YOUR_GITHUB_NAME')
     (HUB/'README.md').write_text(text)
-    versions='# Available versions\n\nOnly files actually available locally are listed. Older builds are archival, not the current recommended preview.\n\n'
-    for group,title in [('current','Current previews and developer files'),('legacy','Historical archive')]:
-        versions+='## '+title+'\n\n| Platform | Version | File | Status |\n| --- | --- | --- | --- |\n'
-        for item in catalog['assets']:
-            if item['group']==group:versions+=f'| {item["platform"]} | {item["version"]} | {link(item)} | {item["status"]} |\n'
-        versions+='\n'
-    if catalog.get('previous_preview_tags'):
-        versions+='## Earlier preview snapshots\n\n'
-        for tag in catalog['previous_preview_tags']:
-            if owner:
-                versions+=f'- [{tag}](https://github.com/{owner}/HypeReader/releases/tag/{tag})\n'
-            else:
-                versions+='- '+tag+'\n'
-        versions+='\nEarlier preview files are preserved unchanged. Use the current preview for the latest source-repository fixes.\n\n'
-    versions+='Use the SHA256SUMS attached to each release to check file integrity. An unversioned Windows build is explicitly labeled; no version is guessed. Historical binaries may retain older interfaces and branding.\n'
+    versions='# Current downloads\n\nOnly the current versions are offered for download.\n\n| Platform | Version | File |\n| --- | --- | --- |\n'
+    for item in catalog['assets']:
+        if item['group']=='current':
+            versions+=f'| {item["platform"]} | {item["version"]} | {link(item)} |\n'
+    versions+='\nSource archives are for developers. The unsigned iOS archive is not an iPhone installer. See [installation instructions](INSTALL.md) and [build status](STATUS.md).\n\nUse the SHA256SUMS attached to the current release to check file integrity.\n'
     (HUB/'docs').mkdir(exist_ok=True)
     (HUB/'docs/VERSIONS.md').write_text(versions)
 
@@ -153,7 +142,7 @@ def prepare(owner=None):
     config['owner']=owner;config_path.write_text(json.dumps(config,indent=2)+'\n')
     catalog=json.loads((HUB/'releases.json').read_text())
     catalog['owner']=owner
-    catalog['assets']=[i for i in catalog['assets'] if i['kind']!='source_archive']
+    catalog['assets']=[i for i in catalog['assets'] if i['group']=='current' and i['kind']!='source_archive']
     definitions=[('HypeReader-Packager','HypeReader-Packager-Source-1.4.0.zip','Windows / macOS source','1.4.0'),
                  ('HypeReader-Mobile','HypeReader-Mobile-Source-Android-1.2.2-iOS-1.0.0.zip','Android / iOS source','Android 1.2.2; iOS 1.0.0')]
     commits={}
@@ -166,7 +155,7 @@ def prepare(owner=None):
             'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
             'status':('Open-source code, synthetic tests and preserved original paper resources; not an installer.' if (root/'validation/paper-release-resources.json').exists() else 'Open-source code and synthetic tests; not an installer.'),'source_commit':commits[name],'installable_iphone_file':False})
     (HUB/'releases.json').write_text(json.dumps(catalog,indent=2)+'\n')
-    for group in ['current','legacy']:
+    for group in ['current']:
         lines=[item['sha256']+'  '+item['asset'] for item in catalog['assets'] if item['group']==group]
         (BASE/'release-assets'/group/'SHA256SUMS').write_text('\n'.join(lines)+'\n')
     render(catalog);related(HUB,owner)

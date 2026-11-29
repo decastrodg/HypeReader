@@ -12,9 +12,9 @@ def verify(workspace=False, assets=None):
     catalog=json.loads((HUB/'releases.json').read_text())
     seen=set()
     for item in catalog['assets']:
-        if item['group'] not in {'current','legacy'}:
-            raise ValueError('Unknown asset group.')
-        expected_tag=catalog['current_tag'] if item['group']=='current' else catalog['legacy_tag']
+        if item['group'] != 'current':
+            raise ValueError('Only current downloads may appear in the public catalog.')
+        expected_tag=catalog['current_tag']
         if item['tag']!=expected_tag:
             raise ValueError('Asset points to an unexpected release tag.')
         name=item['asset']

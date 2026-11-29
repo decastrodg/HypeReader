@@ -41,8 +41,8 @@ python3 HypeReader/maintainer/publish.py --owner YOUR_GITHUB_NAME --publish
 ```
 
 The explicit `--publish` action creates the three public repositories, pushes main
-and publishes two prereleases in the user hub: the current preview and historical
-archive. It includes every prepared current/legacy asset and SHA256SUMS. It does
+and publishes only the current preview in the user hub. It includes the prepared
+current assets and SHA256SUMS. It does
 not buy accounts, sign phone apps, publish to app stores or email testers.
 
 Without `--publish`, the script only checks or prepares local files. It refuses
@@ -58,8 +58,9 @@ only after the actual GitHub owner is supplied and the repositories are created.
 Update the applicable source repository, run its tests and build the target.
 Review the actual signing/device acceptance status. Copy the artifact to
 release-assets/current, update releases.json (filename, version, status, size and
-SHA256), and choose a new preview/release tag and notes. Archive old assets rather
-than changing an already published version's bytes. Regenerate source ZIPs and
+SHA256), and choose a new preview/release tag and notes. Keep older builds in a local maintainer archive. Unpublish older GitHub releases
+by changing them to drafts; only one current release should be public. Do not
+overwrite an already published version’s bytes. Regenerate source ZIPs and
 checksums with prepare.py. Keep the fixture snapshots synchronized on an intentional
 package-contract change.
 

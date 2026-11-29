@@ -6,8 +6,7 @@
     "packager": "HypeReader-Packager",
     "mobile": "HypeReader-Mobile"
   },
-  "current_tag": "preview-2026-11-29.2",
-  "legacy_tag": "legacy-archive",
+  "current_tag": "preview-2026-11-29.3",
   "assets": [
     {
       "asset": "HypeReader-Packager-1.4.0-Windows-x64.exe",
@@ -15,7 +14,7 @@
       "version": "1.4.0",
       "kind": "executable",
       "group": "current",
-      "tag": "preview-2026-11-29.2",
+      "tag": "preview-2026-11-29.3",
       "bytes": 90480640,
       "sha256": "4a5028d46eeb5eec66f78cd28ed7464972a38d4041d16b2c116b12cdc9a81217",
       "status": "Development build; cross-built; unsigned; native Windows launch pending.",
@@ -27,7 +26,7 @@
       "version": "1.4.0",
       "kind": "application_zip",
       "group": "current",
-      "tag": "preview-2026-11-29.2",
+      "tag": "preview-2026-11-29.3",
       "bytes": 60565208,
       "sha256": "dc40299362b1d2977dcd3f9b5ce95a3f607cf2d6ac3e6f60fa1554d973d14072",
       "status": "macOS 15+; ad-hoc signed, not notarized; bundled export check passed.",
@@ -39,10 +38,10 @@
       "version": "1.2.2",
       "kind": "debug_apk",
       "group": "current",
-      "tag": "preview-2026-11-29.2",
+      "tag": "preview-2026-11-29.3",
       "bytes": 7387539,
       "sha256": "127b40fc7dec1a67409343021c9dbce76d466ed65761ebe8ac995de33f5ee8b7",
-      "status": "Development APK; debug key differs from the stored 1.2.1 APK; direct update not possible.",
+      "status": "Android 7 or newer; download and open the APK to install.",
       "installable_iphone_file": false
     },
     {
@@ -51,130 +50,10 @@
       "version": "1.0.0",
       "kind": "unsigned_device_archive",
       "group": "current",
-      "tag": "preview-2026-11-29.2",
+      "tag": "preview-2026-11-29.3",
       "bytes": 1653485,
       "sha256": "793e9e017dd8edabf94835ee2479aa565c3785dabacd93a3a6035495b10723e4",
       "status": "Developer artifact only; NOT an installer; Apple signing and physical-phone testing pending.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-1.2-Windows-legacy.exe",
-      "platform": "Windows x64",
-      "version": "1.2",
-      "kind": "executable",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 90212864,
-      "sha256": "241930e600a958a6656d9d78c7e48f12c60ba31c31a49c5637ac55b2e890804a",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-1.2.1-Windows-legacy.exe",
-      "platform": "Windows x64",
-      "version": "1.2.1",
-      "kind": "executable",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 90213888,
-      "sha256": "60297af7b81ea912f145f57040bedc603600170cbd81730acfa8ee79cc59853c",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-1.3-Windows-legacy.exe",
-      "platform": "Windows x64",
-      "version": "1.3",
-      "kind": "executable",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 90222592,
-      "sha256": "3adb9e03f9184897953e4c1d81707f8bd60b1794b2afb0c63d13de2c69e5fd03",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-1.4-Windows-legacy.exe",
-      "platform": "Windows x64",
-      "version": "1.4",
-      "kind": "executable",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 90225664,
-      "sha256": "ff83481df99c7c5f7865dcc6cdecbc884d1443b73f6633c432c9e9220af5027b",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-UNVERSIONED-Windows-legacy.exe",
-      "platform": "Windows x64",
-      "version": "unknown",
-      "kind": "executable",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 65304064,
-      "sha256": "1d6f24c24beb5cc4df56e988e5da808dcfe7006848c2eb9df906c5fadcd4ef7c",
-      "status": "Earliest available unversioned executable; version and current compatibility are not established.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-1.4-macOS-arm64-baseline.zip",
-      "platform": "macOS ARM64",
-      "version": "1.4 baseline",
-      "kind": "application_zip",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 60564821,
-      "sha256": "22b4911bf9ae3a54a0fbd42e4cb74a5f58ed28f6732e9224be04ad72836a8a41",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-1.4-macOS-arm64-previous-20261124.zip",
-      "platform": "macOS ARM64",
-      "version": "1.4 previous snapshot",
-      "kind": "application_zip",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 60553858,
-      "sha256": "f1f8f331824da35de44d7d3cab2017dea03023cf5339153ca0317beb938ab998",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Mobile-1.1.0-debug.apk",
-      "platform": "Android",
-      "version": "1.1.0",
-      "kind": "debug_apk",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 9843411,
-      "sha256": "0a076738aacdfda18ecc1f9d44d15cfbb7c4ab3844cced78c47d00282101c902",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Mobile-1.2.0-debug.apk",
-      "platform": "Android",
-      "version": "1.2.0",
-      "kind": "debug_apk",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 7387391,
-      "sha256": "530ee1cda5df691a619a905ce0db62d11c21a4cbcaabd44a28a22f0dacde2c59",
-      "status": "Historical build; not revalidated in this repository split.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Mobile-1.2.1-debug.apk",
-      "platform": "Android",
-      "version": "1.2.1",
-      "kind": "debug_apk",
-      "group": "legacy",
-      "tag": "legacy-archive",
-      "bytes": 7387967,
-      "sha256": "6ac7ad6cc5d72ce0f81e0fd2451176c64df186e90f76b31cd99ba26d15a3c388",
-      "status": "Historical build; not revalidated in this repository split.",
       "installable_iphone_file": false
     },
     {
@@ -183,7 +62,7 @@
       "version": "1.4.0",
       "kind": "source_archive",
       "group": "current",
-      "tag": "preview-2026-11-29.2",
+      "tag": "preview-2026-11-29.3",
       "bytes": 114485,
       "sha256": "9bdb2d3b96b3cf796e37e16c3e46f5a46e4e66a933cca84155fe35929d6a6eb8",
       "status": "Open-source code and synthetic tests; not an installer.",
@@ -196,16 +75,13 @@
       "version": "Android 1.2.2; iOS 1.0.0",
       "kind": "source_archive",
       "group": "current",
-      "tag": "preview-2026-11-29.2",
-      "bytes": 22366639,
-      "sha256": "936b915fe7687ef5c924aa0288a953166b72a89cfb8c19b5630e066234d62b01",
+      "tag": "preview-2026-11-29.3",
+      "bytes": 8822668,
+      "sha256": "81e0375ef3eec01286bd387898241ee8d94a5b7a198488fc6125292ad07e5be3",
       "status": "Open-source code, synthetic tests and preserved original paper resources; not an installer.",
-      "source_commit": "407dc4f8da55a3e2ca063f7c90c6b12a5d7929c3",
+      "source_commit": "0e5ab15433bce24e57bf0fbf176dca1755d35420",
       "installable_iphone_file": false
     }
   ],
-  "previous_preview_tags": [
-    "preview-2026-11-29",
-    "preview-2026-11-29.1"
-  ]
+  "download_policy": "current-only"
 }
