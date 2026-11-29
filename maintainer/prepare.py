@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare local source snapshots and download pages. Never contacts GitHub."""
+"""Prepare public installer download pages. Private source repositories are untouched."""
 import hashlib
 import json
 from pathlib import Path
@@ -50,18 +50,6 @@ def commit(root,message):
     return git(root,'rev-parse','HEAD',capture=True)
 
 
-def related(root,owner):
-    p=root/'README.md';text=p.read_text()
-    start='<!-- related-repositories:start -->';end='<!-- related-repositories:end -->'
-    if start in text:
-        a=text.index(start);b=text.index(end,a)+len(end)
-        text=text[:a]+text[b:]
-    if owner:
-        links=' | '.join(f'[{name}](https://github.com/{owner}/{name})' for name in ['HypeReader','HypeReader-Packager','HypeReader-Mobile'])
-        text=text.rstrip()+'\n\n'+start+'\n'+links+'\n'+end+'\n'
-    p.write_text(text.rstrip()+'\n')
-
-
 def render(catalog):
     owner=catalog['owner']
     def link(item,label=None):
@@ -90,14 +78,14 @@ Choose your platform. These are the current preview builds.
         if item['group']=='current' and item['kind'] in labels:
             software,label=labels[item['kind']]
             text+=f'| {software} | {item["platform"]} | {item["version"]} | {link(item,label)} |\n'
-    text+='| Mobile app | iPhone / iPad | 1.0.0 | Xcode installation; [instructions](docs/INSTALL.md#iphone--ipad) |\n'
+    text+='| Mobile app | iPhone / iPad | — | Public download not available yet |\n'
     text+="""
 **Android:** download the APK on your phone, open it and follow the installation prompts.
 
 **Mac:** requires Apple Silicon and macOS 15 or newer.
 
-**iPhone/iPad:** installation currently requires a Mac with Xcode. An App Store
-or TestFlight download is not available yet.
+**iPhone/iPad:** a public installer, App Store download or TestFlight invitation
+is not available yet.
 
 [Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 
@@ -107,12 +95,6 @@ or TestFlight download is not available yet.
 2. Copy the complete output folder to your phone.
 3. Open the package folder in the mobile app and tap the image to inspect a spectrum.
 
-## Source code
-
-- [Packager: Windows and macOS](https://github.com/OWNER/HypeReader-Packager).
-- [Mobile: Android and iOS](https://github.com/OWNER/HypeReader-Mobile).
-- [Current source archives and developer files](docs/VERSIONS.md).
-
 ## Help
 
 [Report a problem](https://github.com/OWNER/HypeReader/issues) with the app version,
@@ -120,15 +102,14 @@ operating system and steps to reproduce it.
 
 ## License
 
-HypeReader source is MIT licensed. Third-party libraries and mission data retain
-their own license terms.
+Third-party libraries and mission data retain their own license terms.
 """.replace('OWNER',owner or 'YOUR_GITHUB_NAME')
     (HUB/'README.md').write_text(text)
     versions='# Current downloads\n\nOnly the current versions are offered for download.\n\n| Platform | Version | File |\n| --- | --- | --- |\n'
     for item in catalog['assets']:
         if item['group']=='current':
             versions+=f'| {item["platform"]} | {item["version"]} | {link(item)} |\n'
-    versions+='\nSource archives are for developers. The unsigned iOS archive is not an iPhone installer. See [installation instructions](INSTALL.md) and [build status](STATUS.md).\n\nUse the SHA256SUMS attached to the current release to check file integrity.\n'
+    versions+='\nSee [installation instructions](INSTALL.md) and [build status](STATUS.md).\n\nUse the SHA256SUMS attached to the current release to check file integrity.\n'
     (HUB/'docs').mkdir(exist_ok=True)
     (HUB/'docs/VERSIONS.md').write_text(versions)
 
@@ -142,23 +123,13 @@ def prepare(owner=None):
     config['owner']=owner;config_path.write_text(json.dumps(config,indent=2)+'\n')
     catalog=json.loads((HUB/'releases.json').read_text())
     catalog['owner']=owner
-    catalog['assets']=[i for i in catalog['assets'] if i['group']=='current' and i['kind']!='source_archive']
-    definitions=[('HypeReader-Packager','HypeReader-Packager-Source-1.4.0.zip','Windows / macOS source','1.4.0'),
-                 ('HypeReader-Mobile','HypeReader-Mobile-Source-Android-1.2.2-iOS-1.0.0.zip','Android / iOS source','Android 1.2.2; iOS 1.0.0')]
-    commits={}
-    for name,filename,platform,version in definitions:
-        root=BASE/name;related(root,owner)
-        commits[name]=commit(root,'Prepare standalone open-source repository')
-        target=BASE/'release-assets/current'/filename
-        git(root,'archive','--format=zip','--prefix='+name+'/','--output',str(target),'HEAD')
-        catalog['assets'].append({'asset':filename,'platform':platform,'version':version,'kind':'source_archive','group':'current','tag':catalog['current_tag'],
-            'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
-            'status':('Open-source code, synthetic tests and preserved original paper resources; not an installer.' if (root/'validation/paper-release-resources.json').exists() else 'Open-source code and synthetic tests; not an installer.'),'source_commit':commits[name],'installable_iphone_file':False})
+    commits=json.loads((BASE/'prepared-commits.json').read_text()) if (BASE/'prepared-commits.json').exists() else {}
+    verify(assets=BASE/'release-assets')
     (HUB/'releases.json').write_text(json.dumps(catalog,indent=2)+'\n')
     for group in ['current']:
         lines=[item['sha256']+'  '+item['asset'] for item in catalog['assets'] if item['group']==group]
         (BASE/'release-assets'/group/'SHA256SUMS').write_text('\n'.join(lines)+'\n')
-    render(catalog);related(HUB,owner)
+    render(catalog)
     verify(workspace=True,assets=BASE/'release-assets')
     commits['HypeReader']=commit(HUB,'Prepare user downloads, guides and version catalog')
     (BASE/'prepared-commits.json').write_text(json.dumps(commits,indent=2)+'\n')
@@ -171,5 +142,5 @@ if __name__=='__main__':
     p.add_argument('--owner')
     args=p.parse_args()
     config,catalog=prepare(args.owner)
-    print('Prepared three local Git repositories and',len(catalog['assets']),'release assets.')
+    print('Prepared public download catalog and',len(catalog['assets']),'application files.')
     print('Owner:',config['owner'] or 'not configured; no GitHub changes made')

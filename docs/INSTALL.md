@@ -33,15 +33,8 @@ removing the installed app.
 
 ## iPhone / iPad
 
-An App Store or TestFlight download is not available yet. Installation requires
-a Mac with Xcode:
-
-1. Open `ios/HypeReader.xcodeproj` from the [Mobile source repository](https://github.com/decastrodg/HypeReader-Mobile).
-2. Select your Apple signing team and connect your iPhone.
-3. Select the phone in Xcode and run the app.
-
-The unsigned archive in the developer downloads cannot be installed directly on
-an iPhone. See the [iOS build guide](https://github.com/decastrodg/HypeReader-Mobile/tree/main/ios).
+A public iPhone/iPad installer, App Store download or TestFlight invitation is
+not available yet. This page will be updated when public installation is available.
 
 ## Open your imagery
 

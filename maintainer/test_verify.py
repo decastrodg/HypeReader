@@ -18,7 +18,7 @@ class ReleaseCatalogTest(unittest.TestCase):
         verify.HUB=self.root
         self.bytes=b'controlled test artifact'
         self.catalog={'current_tag':'preview-test','legacy_tag':'archive-test','assets':[
-            {'asset':'example.apk','group':'current','tag':'preview-test',
+            {'asset':'example.apk','kind':'debug_apk','group':'current','tag':'preview-test',
              'bytes':len(self.bytes),'sha256':hashlib.sha256(self.bytes).hexdigest(),
              'installable_iphone_file':False}]}
         folder=self.root/'assets/current';folder.mkdir(parents=True)
@@ -37,7 +37,7 @@ class ReleaseCatalogTest(unittest.TestCase):
         with self.assertRaises(ValueError):verify.verify(assets=self.root/'assets')
 
     def test_invalid_publication_metadata_is_rejected(self):
-        changes=[{'group':'legacy'},{'group':'../../outside'},{'asset':'../outside.apk'},
+        changes=[{'kind':'source_archive'},{'kind':'unsigned_device_archive'},{'group':'legacy'},{'group':'../../outside'},{'asset':'../outside.apk'},
                  {'tag':'unexpected-release'},{'sha256':'not-a-checksum'},
                  {'installable_iphone_file':True},{'bytes':2*1024**3}]
         for change in changes:

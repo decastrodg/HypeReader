@@ -14,6 +14,8 @@ def verify(workspace=False, assets=None):
     for item in catalog['assets']:
         if item['group'] != 'current':
             raise ValueError('Only current downloads may appear in the public catalog.')
+        if item.get('kind') not in {'executable','application_zip','debug_apk'}:
+            raise ValueError('Public downloads may contain application installers only; keep source and developer archives private.')
         expected_tag=catalog['current_tag']
         if item['tag']!=expected_tag:
             raise ValueError('Asset points to an unexpected release tag.')

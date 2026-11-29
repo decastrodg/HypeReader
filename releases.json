@@ -2,10 +2,6 @@
   "schema_version": 1,
   "owner": "decastrodg",
   "hub_repository": "HypeReader",
-  "source_repositories": {
-    "packager": "HypeReader-Packager",
-    "mobile": "HypeReader-Mobile"
-  },
   "current_tag": "preview-2026-11-29.3",
   "assets": [
     {
@@ -43,45 +39,8 @@
       "sha256": "127b40fc7dec1a67409343021c9dbce76d466ed65761ebe8ac995de33f5ee8b7",
       "status": "Android 7 or newer; download and open the APK to install.",
       "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-iOS-1.0.0-UNSIGNED-device-archive.zip",
-      "platform": "iOS",
-      "version": "1.0.0",
-      "kind": "unsigned_device_archive",
-      "group": "current",
-      "tag": "preview-2026-11-29.3",
-      "bytes": 1653485,
-      "sha256": "793e9e017dd8edabf94835ee2479aa565c3785dabacd93a3a6035495b10723e4",
-      "status": "Developer artifact only; NOT an installer; Apple signing and physical-phone testing pending.",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Packager-Source-1.4.0.zip",
-      "platform": "Windows / macOS source",
-      "version": "1.4.0",
-      "kind": "source_archive",
-      "group": "current",
-      "tag": "preview-2026-11-29.3",
-      "bytes": 114485,
-      "sha256": "9bdb2d3b96b3cf796e37e16c3e46f5a46e4e66a933cca84155fe35929d6a6eb8",
-      "status": "Open-source code and synthetic tests; not an installer.",
-      "source_commit": "52efe390267c146a7175c5c3ee8d6495119e2243",
-      "installable_iphone_file": false
-    },
-    {
-      "asset": "HypeReader-Mobile-Source-Android-1.2.2-iOS-1.0.0.zip",
-      "platform": "Android / iOS source",
-      "version": "Android 1.2.2; iOS 1.0.0",
-      "kind": "source_archive",
-      "group": "current",
-      "tag": "preview-2026-11-29.3",
-      "bytes": 8822668,
-      "sha256": "81e0375ef3eec01286bd387898241ee8d94a5b7a198488fc6125292ad07e5be3",
-      "status": "Open-source code, synthetic tests and preserved original paper resources; not an installer.",
-      "source_commit": "0e5ab15433bce24e57bf0fbf176dca1755d35420",
-      "installable_iphone_file": false
     }
   ],
-  "download_policy": "current-only"
+  "download_policy": "current-only",
+  "source_distribution": "private"
 }

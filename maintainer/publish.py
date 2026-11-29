@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Manually create the three public repositories and attach the reviewed builds."""
+"""Manually create the public download hub and attach application installers."""
 import argparse
 import json
 from pathlib import Path
@@ -22,7 +22,7 @@ def main():
     parser.add_argument('--owner',help='GitHub username or organization; no password/token arguments')
     modes=parser.add_mutually_exclusive_group()
     modes.add_argument('--prepare-only',action='store_true',help='Local snapshots and documentation only')
-    modes.add_argument('--publish',action='store_true',help='Create public repositories, push source and publish the current preview')
+    modes.add_argument('--publish',action='store_true',help='Create the public download hub and publish the current installers')
     args=parser.parse_args()
     if not args.prepare_only and not args.publish:
         data=verify(workspace=True,assets=BASE/'release-assets')
@@ -31,7 +31,7 @@ def main():
         print('To publish after review and gh auth login: --owner YOUR_GITHUB_NAME --publish')
         return 0
     # Never stage unrelated maintainer edits into a public push.
-    for name in ['HypeReader','HypeReader-Packager','HypeReader-Mobile']:
+    for name in ['HypeReader']:
         root=BASE/name
         if (root/'.git').exists() and git(root,'status','--porcelain',capture=True):
             raise RuntimeError('Review and commit local changes before preparing publication: '+name)
@@ -48,14 +48,14 @@ def main():
     if owner_type=='User' and actor.casefold()!=owner.casefold():
         raise RuntimeError('GitHub is signed in as '+actor+', but the requested owner is '+owner+'. No repositories were created.')
     # Refuse all existing names before creating anything; never overwrite an existing project.
-    for item in config['repositories']:
+    for item in [i for i in config['repositories'] if i['name']=='HypeReader']:
         full=owner+'/'+item['name']
         result=gh('api','repos/'+full,capture=True,check=False)
         if result.returncode==0:raise RuntimeError('Repository already exists; no overwrite attempted: '+full)
         if '404' not in result.stderr:raise RuntimeError('Cannot establish whether repository is available: '+full+'\n'+result.stderr)
     state={'owner':owner,'created_repositories':[],'published_releases':[]}
     state_file=BASE/'publication-result.json'
-    for item in config['repositories']:
+    for item in [i for i in config['repositories'] if i['name']=='HypeReader']:
         full=owner+'/'+item['name']
         gh('repo','create',full,'--public','--description',item['description'],
            '--source',str(BASE/item['path']),'--remote','origin','--push')
@@ -69,7 +69,7 @@ def main():
            '--latest=false','--title',title,'--notes-file',str(HUB/'maintainer'/notes),*[str(f) for f in files])
         state['published_releases'].append('https://github.com/'+owner+'/HypeReader/releases/tag/'+tag)
         state_file.write_text(json.dumps(state,indent=2)+'\n')
-    print('Published the three repositories and the current preview release. See publication-result.json.')
+    print('Published the public download hub and current application files. See publication-result.json.')
     return 0
 
 
