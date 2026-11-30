@@ -26,10 +26,10 @@ required before installing it on a phone. See the [iOS instructions](docs/INSTAL
 
 ## User guide
 
-[Illustrated guide (PDF)](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/HypeReader_User_Guide.pdf) · [Complete Overleaf project](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/HypeReader_User_Guide_Overleaf.zip)
+[User guide (PDF)](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/hypereader_guide.pdf)
 
 The 25-page guide covers the Packager, mobile controls, continuum options, GPS,
-field notes and all 25 tested input imports. [Field-notes quick guide](docs/FIELD_NOTES.md).
+field notes and all 25 tested input imports.
 
 ## Use your data
 

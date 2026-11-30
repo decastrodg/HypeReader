@@ -53,7 +53,7 @@
       "installable_iphone_file": false
     },
     {
-      "asset": "HypeReader_User_Guide.pdf",
+      "asset": "hypereader_guide.pdf",
       "platform": "All platforms",
       "version": "1.1",
       "kind": "documentation_pdf",
@@ -61,20 +61,8 @@
       "tag": "preview-2026-11-29.4",
       "installable_iphone_file": false,
       "status": "Complete illustrated guide, 25 pages; includes field notes and all 25 tested input imports.",
-      "bytes": 8935058,
-      "sha256": "accdee0a6d7fcd1f15105c3ef0007493c819f3c09e0321d0573030539795f902"
-    },
-    {
-      "asset": "HypeReader_User_Guide_Overleaf.zip",
-      "platform": "All platforms",
-      "version": "1.1",
-      "kind": "documentation_latex",
-      "group": "current",
-      "tag": "preview-2026-11-29.4",
-      "installable_iphone_file": false,
-      "status": "Complete illustrated guide, 25 pages; includes field notes and all 25 tested input imports.",
-      "bytes": 7332490,
-      "sha256": "7e5fc2e495fb30543babb7cf99985de0f98ab31b0147187062e99cc7be08ac33"
+      "bytes": 8934760,
+      "sha256": "5f1497f68d7475dd3b74b9b3df0ac402591008c33f8cf6213234a59e97bf3118"
     }
   ],
   "download_policy": "current-only",

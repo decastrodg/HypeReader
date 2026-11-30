@@ -2,7 +2,7 @@
 
 - **Android Mobile 1.3.0 / iOS Mobile 1.1.0:** mark image points or boxes, save field observations, revisit/edit/delete annotations, and export CSV or a transferable JSON notebook. Classic layout retained.
 - Notes reopen with the same cube. Image coordinates and phone GPS are recorded separately. Export JSON before removing the app or clearing storage.
-- **User guide edition 1.1:** complete 25-page illustrated PDF and editable Overleaf project, including all 25 tested input imports.
+- **User guide edition 1.1:** complete 25-page illustrated PDF, including all 25 tested input imports.
 - **Packager 1.4.0:** Windows and Apple Silicon Mac downloads retained unchanged.
 
 Android retains the current 1.2.2 signing certificate. The iOS download is a compiled
