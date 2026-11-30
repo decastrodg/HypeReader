@@ -57,6 +57,19 @@ class ReleaseCatalogTest(unittest.TestCase):
                 self.save(data)
                 with self.assertRaises(ValueError):verify.verify()
 
+    def test_documentation_zip_rejects_application_code(self):
+        import zipfile
+        data=copy.deepcopy(self.catalog); item=data['assets'][0]
+        item.update(asset='HypeReader_User_Guide_Overleaf.zip',kind='documentation_latex')
+        file=self.root/'assets/current'/item['asset']
+        for name, accepted in [('main.tex',True),('app.swift',False),('../outside.tex',False)]:
+            with zipfile.ZipFile(file,'w') as z:z.writestr(name,'test')
+            item['bytes']=file.stat().st_size;item['sha256']=hashlib.sha256(file.read_bytes()).hexdigest()
+            self.save(data)
+            if accepted:self.assertEqual(verify.verify(assets=self.root/'assets'),data)
+            else:
+                with self.assertRaises(ValueError):verify.verify(assets=self.root/'assets')
+
     def test_duplicate_asset_is_rejected(self):
         data=copy.deepcopy(self.catalog);data['assets']*=2
         self.save(data)

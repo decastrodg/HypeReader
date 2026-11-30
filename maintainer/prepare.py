@@ -62,7 +62,7 @@ def render(catalog):
 
 Turn satellite and airborne imagery into packages you can explore on your phone.
 Use **HypeReader Packager** on your computer to prepare the data, then open the
-package in **HypeReader Mobile** to view the image, inspect spectra and use GPS.
+package in **HypeReader Mobile** to view the image, inspect spectra, use GPS and save field notes.
 
 ## Downloads
 
@@ -89,11 +89,19 @@ required before installing it on a phone. See the [iOS instructions](docs/INSTAL
 
 [Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 
+## User guide
+
+[Illustrated guide (PDF)](https://github.com/OWNER/HypeReader/releases/download/preview-2026-11-29.4/HypeReader_User_Guide.pdf) · [Complete Overleaf project](https://github.com/OWNER/HypeReader/releases/download/preview-2026-11-29.4/HypeReader_User_Guide_Overleaf.zip)
+
+The 25-page guide covers the Packager, mobile controls, continuum options, GPS,
+field notes and all 25 tested input imports. [Field-notes quick guide](docs/FIELD_NOTES.md).
+
 ## Use your data
 
 1. Open your imagery in the desktop Packager and create a mobile package.
 2. Copy the complete output folder to your phone.
 3. Open the package folder in the mobile app and tap the image to inspect a spectrum.
+4. Use Field notes to mark points/boxes, save observations and export a JSON backup.
 
 ## Help
 

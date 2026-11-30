@@ -14,14 +14,18 @@ def verify(workspace=False, assets=None):
     for item in catalog['assets']:
         if item['group'] != 'current':
             raise ValueError('Only current downloads may appear in the public catalog.')
-        if item.get('kind') not in {'executable','application_zip','debug_apk','unsigned_device_archive'}:
-            raise ValueError('Public downloads may contain application builds only; keep source archives private.')
+        if item.get('kind') not in {'executable','application_zip','debug_apk','unsigned_device_archive','documentation_pdf','documentation_latex'}:
+            raise ValueError('Only application builds and the user guide may be public; keep application source private.')
         expected_tag=catalog['current_tag']
         if item['tag']!=expected_tag:
             raise ValueError('Asset points to an unexpected release tag.')
         name=item['asset']
         if Path(name).name!=name or name in {'.','..'}:
             raise ValueError('Release asset must be a basename: '+name)
+        if item['kind']=='documentation_pdf' and name!='HypeReader_User_Guide.pdf':
+            raise ValueError('Unexpected documentation PDF.')
+        if item['kind']=='documentation_latex' and name!='HypeReader_User_Guide_Overleaf.zip':
+            raise ValueError('Unexpected documentation project.')
         key=(item['group'],name)
         if key in seen:raise ValueError('Duplicate release asset: '+name)
         seen.add(key)
@@ -32,6 +36,13 @@ def verify(workspace=False, assets=None):
             raise ValueError('No signed iPhone installer has been validated for this catalog.')
         if assets is not None:
             file=assets/item['group']/name
+            if item['kind']=='documentation_latex':
+                import zipfile
+                with zipfile.ZipFile(file) as archive:
+                    for entry in archive.infolist():
+                        path=Path(entry.filename)
+                        if path.is_absolute() or '..' in path.parts or path.suffix.lower() not in {'.tex','.pdf','.png','.jpg','.txt','.json'}:
+                            raise ValueError('Application source or unsafe entry in guide project: '+entry.filename)
             if file.stat().st_size!=item['bytes'] or hashlib.sha256(file.read_bytes()).hexdigest()!=item['sha256']:
                 raise ValueError('Asset does not match catalog: '+name)
     if workspace:
