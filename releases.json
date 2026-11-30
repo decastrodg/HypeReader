@@ -47,8 +47,8 @@
       "kind": "unsigned_device_archive",
       "group": "current",
       "tag": "preview-2026-11-29.4",
-      "bytes": 1817427,
-      "sha256": "93a579807baf7e3e8c9441a2c2357d0567e677da8839bf21e5a5bc2a4448d019",
+      "bytes": 1820110,
+      "sha256": "b169574d9709aecffa15fb31a474488937b16bfa1969fdd578ef8f16282d29d7",
       "status": "Compiled iOS app with field notes; Apple signing required before installation; physical-phone checks pending.",
       "installable_iphone_file": false
     },
