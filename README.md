@@ -24,6 +24,15 @@ required before installing it on a phone. See the [iOS instructions](docs/INSTAL
 
 [Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 
+## Video tutorial
+
+[![Watch the HypeReader tutorial](https://i.ytimg.com/vi/MRm7PnfzDCA/hqdefault.jpg)](https://youtu.be/MRm7PnfzDCA)
+
+[Watch the complete tutorial (4 min 42 s)](https://youtu.be/MRm7PnfzDCA).
+Follow a real EMIT hyperspectral dataset from desktop packaging to mobile image
+and spectrum inspection, band selection, continuum removal, GPS and field notes.
+The video is in English with written instructions; GPS is demonstrated in the iOS Simulator.
+
 ## User guide
 
 [User guide (PDF)](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/hypereader_guide.pdf)
