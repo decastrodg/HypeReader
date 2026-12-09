@@ -1,22 +1,22 @@
-# Current development status
+# Current build and verification status
 
-| Target | Built | Current acceptance limits |
+| Target | Version | Executed checks |
 | --- | --- | --- |
-| Windows Packager 1.4.0 | Existing build retained | Unsigned; native Windows launch/export pending |
-| Mac Packager 1.4.0 | Existing build retained | Bundled export checked; ad-hoc signed, not notarized |
-| Android Mobile 1.3.0 | Yes | JVM tests and 6 emulator viewer tests pass; field notes exercised on real EMIT crop |
-| iOS Mobile 1.1.0 | Yes, unsigned device archive | Simulator build/launch and shared Swift workflow checks pass; physical-iPhone checks pending |
+| Windows Packager | 1.5.0 | Native Windows GitHub Actions tests, bundled runtime imports and executable build passed. |
+| Mac Packager | 1.5.0 | Source/product tests, real Tk window preview/export/theme checks and bundled EMIT launch passed. |
+| Android Mobile | 1.4.0 | 42 JVM tests passed (one optional external-data audit skipped); 7 emulator regression/comparison tests passed, plus real EMIT screenshot workflows. |
+| iOS Mobile | 1.2.0 (3) | 16 Swift tests, simulator build/launch, unsigned iPhone build, standalone publisher script and real EMIT shared-model workflow passed. |
 
-New in the mobile apps: image-linked point/box notes, explicit save/edit/delete,
-revisit, CSV export and shared JSON backup/import. Classic controls are retained.
-A box marks an area; View on image samples its centre pixel, not an ROI mean.
+The apps include the approved Light/Dark interface, icon and same-package A/B
+spectrum comparison. Existing package, field-note and continuum definitions are retained.
+The APK certificate matches the previous 1.3.0 public download.
 
-The Android APK retains the current 1.2.2 signing certificate. Earlier 1.2.1
-installations can use a different key; preserve existing data and consult
-[installation troubleshooting](INSTALL.md#if-android-says-app-not-installed).
-The emulator update was tested under an isolated application identifier to leave
-its older installation untouched. The public APK retains its original identifier.
+Desktop binaries are unsigned/ad-hoc signed and the Mac bundle is not notarized.
+The iOS archive needs Apple signing. No App Store or TestFlight submission is
+performed by these downloads. Physical-iPhone GPS/Files acceptance, a physical
+Android update and visual Windows launch remain separate from the executed
+compiler, unit and emulator checks. Simulated locations are not GPS accuracy validation.
 
-The iOS archive requires Apple signing before phone installation. No App Store or
-TestFlight upload has occurred. Simulated location checks are not physical GPS
-accuracy validation. Only current downloads are public; application source stays private.
+Scientific benchmarks in the paper and supplement refer to their recorded frozen
+versions; this release does not replace those results with new performance claims.
+Only current downloads are public; the application source repositories remain private.

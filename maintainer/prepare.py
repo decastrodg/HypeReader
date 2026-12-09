@@ -51,75 +51,25 @@ def commit(root,message):
 
 
 def render(catalog):
-    owner=catalog['owner']
-    def link(item,label=None):
-        label=label or item['asset']
-        if owner:
-            url=f'https://github.com/{owner}/HypeReader/releases/download/{item["tag"]}/{quote(item["asset"])}'
-            return f'[{label}]({url})'
-        return '`'+item['asset']+'`'
-    text="""# HypeReader
-
-Turn satellite and airborne imagery into packages you can explore on your phone.
-Use **HypeReader Packager** on your computer to prepare the data, then open the
-package in **HypeReader Mobile** to view the image, inspect spectra, use GPS and save field notes.
-
-## Downloads
-
-Choose your platform. These are the current preview builds.
-
-| Software | Platform | Version | Download |
-| --- | --- | --- | --- |
-"""
-    labels={'executable':('Packager','Download for Windows'),
-            'application_zip':('Packager','Download for Mac'),
-            'debug_apk':('Mobile app','Download for Android'),
-            'unsigned_device_archive':('Mobile app','Download iOS build (signing required)')}
+    """Refresh version links without overwriting the maintained user-facing guide/tutorial text."""
+    readme=HUB/'README.md'
+    text=readme.read_text()
     for item in catalog['assets']:
-        if item['group']=='current' and item['kind'] in labels:
-            software,label=labels[item['kind']]
-            text+=f'| {software} | {item["platform"]} | {item["version"]} | {link(item,label)} |\n'
-    text+="""
-**Android:** download the APK on your phone, open it and follow the installation prompts.
-
-**Mac:** requires Apple Silicon and macOS 15 or newer.
-
-**iPhone/iPad:** the iOS app is available as an Xcode archive. Apple signing is
-required before installing it on a phone. See the [iOS instructions](docs/INSTALL.md#iphone--ipad).
-
-[Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
-
-## User guide
-
-[User guide (PDF)](https://github.com/OWNER/HypeReader/releases/download/preview-2026-11-29.4/hypereader_guide.pdf)
-
-The 25-page guide covers the Packager, mobile controls, continuum options, GPS,
-field notes and all 25 tested input imports.
-
-## Use your data
-
-1. Open your imagery in the desktop Packager and create a mobile package.
-2. Copy the complete output folder to your phone.
-3. Open the package folder in the mobile app and tap the image to inspect a spectrum.
-4. Use Field notes to mark points/boxes, save observations and export a JSON backup.
-
-## Help
-
-[Report a problem](https://github.com/OWNER/HypeReader/issues) with the app version,
-operating system and steps to reproduce it.
-
-## License
-
-Third-party libraries and mission data retain their own license terms.
-""".replace('OWNER',owner or 'YOUR_GITHUB_NAME')
-    (HUB/'README.md').write_text(text)
-    versions='# Current downloads\n\nOnly the current versions are offered for download.\n\n| Platform | Version | File |\n| --- | --- | --- |\n'
+        if item['group'] != 'current':continue
+        name=item['asset']
+        url=f'https://github.com/{catalog["owner"]}/HypeReader/releases/download/{item["tag"]}/{quote(name)}'
+        if item['kind']=='documentation_pdf':continue
+        pattern=r'https://github\.com/[^/]+/HypeReader/releases/download/[^/)]+/HypeReader-'+('Packager-' if item['kind'] in {'executable','application_zip'} else 'Mobile-' if item['kind']=='debug_apk' else 'iOS-')+r'[^)\s]+'+('\.exe' if item['kind']=='executable' else '\.apk' if item['kind']=='debug_apk' else '\.zip')
+        # Platform-specific endings prevent replacing another platform's URL.
+        if item['kind']=='application_zip':pattern=pattern.replace(r'[^)\s]+\.zip',r'[^)\s]+macOS[^)\s]*\.zip')
+        text=re.sub(pattern,url,text)
+    readme.write_text(text)
+    rows='# Current downloads\n\n| Platform | Version | File |\n| --- | --- | --- |\n'
     for item in catalog['assets']:
         if item['group']=='current':
-            versions+=f'| {item["platform"]} | {item["version"]} | {link(item)} |\n'
-    versions+='\nSee [installation instructions](INSTALL.md) and [build status](STATUS.md).\n\nUse the SHA256SUMS attached to the current release to check file integrity.\n'
-    (HUB/'docs').mkdir(exist_ok=True)
-    (HUB/'docs/VERSIONS.md').write_text(versions)
+            url=f'https://github.com/{catalog["owner"]}/HypeReader/releases/download/{item["tag"]}/{quote(item["asset"])}'
+            rows+=f'| {item["platform"]} | {item["version"]} | [{item["asset"]}]({url}) |\n'
+    (HUB/'docs/VERSIONS.md').write_text(rows)
 
 
 def prepare(owner=None):

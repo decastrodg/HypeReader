@@ -25,11 +25,11 @@ Requires Android 7 or newer.
 
 ### If Android says “App not installed”
 
-If you already have HypeReader, the installed copy may use a different signing
-key. Save your packages and exported files outside the app before removing the
-previous installation and installing the current APK. Uninstalling an app can
-erase its stored data. If you cannot back up your files, report the error before
-removing the installed app.
+The new APK uses the same certificate as the previous 1.3.0 download and can
+update that version normally. If Android rejects another existing installation,
+report the installed version and exact message before uninstalling. Export your
+field notes as JSON and keep source packages outside app-private storage before
+any installation change that could remove local data.
 
 ## iPhone / iPad
 
@@ -50,3 +50,9 @@ PNG/geolocation files together. Choose **Open package folder** in the app.
 Tap a pixel for its spectrum. Choose the display bands separately from the
 spectral range. GPS can show your position on the image when the package contains
 valid coordinates and covers your location.
+
+## New controls
+
+Light/Dark saves appearance. Pin reference retains spectrum A; subsequent taps update B.
+Both curves share the selected interval, flagged-band mask and continuum settings.
+Options includes an A/B comparison CSV export.

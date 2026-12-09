@@ -1,56 +1,66 @@
 # HypeReader
 
-Turn satellite and airborne imagery into packages you can explore on your phone.
-Use **HypeReader Packager** on your computer to prepare the data, then open the
-package in **HypeReader Mobile** to view the image, inspect spectra, use GPS and save field notes.
+Offline hyperspectral and multispectral image inspection on your smartphone.
+Prepare a product with **HypeReader Packager** on your computer, then inspect pixel
+spectra, compare two locations, use continuum removal, see your position on
+georeferenced imagery and save field notes on your phone.
+
+**New:** flat graphite/green controls, saved Light/Dark appearance and A/B spectrum comparison.
 
 ## Downloads
 
-Choose your platform. These are the current preview builds.
-
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.4.0 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/HypeReader-Packager-1.4.0-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.4.0 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/HypeReader-Packager-1.4.0-macOS-arm64.zip) |
-| Mobile app | Android | 1.3.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/HypeReader-Mobile-1.3.0-debug.apk) |
-| Mobile app | iPhone / iPad | 1.1.0 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/HypeReader-iOS-1.1.0-UNSIGNED-device-archive.zip) |
+| Packager | Windows x64 | 1.5.0 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/v2026.12.08/HypeReader-Packager-1.5.0-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.5.0 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/v2026.12.08/HypeReader-Packager-1.5.0-macOS-arm64.zip) |
+| Mobile app | Android | 1.4.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/v2026.12.08/HypeReader-Mobile-1.4.0.apk) |
+| Mobile app | iPhone / iPad | 1.2.0 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/v2026.12.08/HypeReader-iOS-1.2.0-UNSIGNED-device-archive.zip) |
 
-**Android:** download the APK on your phone, open it and follow the installation prompts.
+**Android:** open the downloaded APK on your phone and follow the installation prompts.
 
-**Mac:** requires Apple Silicon and macOS 15 or newer.
+**Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
-**iPhone/iPad:** the iOS app is available as an Xcode archive. Apple signing is
-required before installing it on a phone. See the [iOS instructions](docs/INSTALL.md#iphone--ipad).
+**iPhone/iPad:** the download is an Xcode archive for Apple signing. The publisher
+completes installation/distribution through Xcode; opening the ZIP on an iPhone
+does not install it. [iOS instructions](docs/INSTALL.md#iphone--ipad).
 
-[Installation and troubleshooting](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
+[Installation](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
+
+## User guide
+
+[Download the user guide (PDF)](https://github.com/decastrodg/HypeReader/releases/latest/download/hypereader_guide.pdf)
+
+The 18-page guide explains each workflow and control, including Light/Dark,
+comparison, continuum methods, GPS, field notes and all 25 tested input imports.
+
+## Compare two spectra
+
+Tap a pixel and choose **Pin reference**. Tap another pixel to update B while A
+stays fixed. Both use the same interval, band mask and continuum settings.
+Use **Replace reference**, **Clear comparison** or export the A/B comparison CSV.
 
 ## Video tutorial
 
 [![Watch the HypeReader tutorial](https://i.ytimg.com/vi/MRm7PnfzDCA/hqdefault.jpg)](https://youtu.be/MRm7PnfzDCA)
 
-[Watch the complete tutorial (4 min 42 s)](https://youtu.be/MRm7PnfzDCA).
-Follow a real EMIT hyperspectral dataset from desktop packaging to mobile image
-and spectrum inspection, band selection, continuum removal, GPS and field notes.
-The video is in English with written instructions; GPS is demonstrated in the iOS Simulator.
-
-## User guide
-
-[User guide (PDF)](https://github.com/decastrodg/HypeReader/releases/download/preview-2026-11-29.4/hypereader_guide.pdf)
-
-The 25-page guide covers the Packager, mobile controls, continuum options, GPS,
-field notes and all 25 tested input imports.
+[Watch the complete tutorial](https://youtu.be/MRm7PnfzDCA). English written instructions
+follow a real EMIT product from desktop packaging to mobile inspection. The PDF
+covers the updated interface and comparison controls.
 
 ## Use your data
 
-1. Open your imagery in the desktop Packager and create a mobile package.
-2. Copy the complete output folder to your phone.
-3. Open the package folder in the mobile app and tap the image to inspect a spectrum.
-4. Use Field notes to mark points/boxes, save observations and export a JSON backup.
+1. Open a supported product file or complete scene folder in Packager.
+2. Create a package; full-scene export is the default and PNG generation is optional.
+3. Copy its complete folder to the phone and choose **Open package folder**.
+4. Inspect spectra, compare pixels and save point/box field notes. Export JSON for a notebook backup.
 
-## Help
+Compatible private airborne imagery can use the same workflow when the format and
+spectral/spatial metadata are supported. See the guide for product-specific inputs.
 
-[Report a problem](https://github.com/decastrodg/HypeReader/issues) with the app version,
-operating system and steps to reproduce it.
+## Help and privacy
+
+[Report a problem](https://github.com/decastrodg/HypeReader/issues) with the platform,
+version and steps to reproduce it. [Privacy policy](docs/PRIVACY.md).
 
 ## License
 
