@@ -5,16 +5,16 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New:** optional guided tours on Android, iOS, Windows and Mac. Controls share the Light/Dark appearance and A/B spectrum comparison.
+**New:** Android and iOS include a 224-band Cuprite example. Choose **Try Cuprite demo** to begin offline. Loading indicators cover your own packages too; Windows and Mac show activity while preparing data.
 
 ## Downloads
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.5.2 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-Packager-1.5.2-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.5.2 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-Packager-1.5.2-macOS-arm64.zip) |
-| Mobile app | Android | 1.4.3 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-Mobile-1.4.3.apk) |
-| Mobile app | iPhone / iPad | 1.2.2 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-iOS-1.2.2-UNSIGNED-device-archive.zip) |
+| Packager | Windows x64 | 1.5.3 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/cuprite-demo-1.4.4/HypeReader-Packager-1.5.3-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.5.3 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/cuprite-demo-1.4.4/HypeReader-Packager-1.5.3-macOS-arm64.zip) |
+| Mobile app | Android | 1.4.4 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/cuprite-demo-1.4.4/HypeReader-Mobile-1.4.4.apk) |
+| Mobile app | iPhone / iPad | 1.2.3 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/cuprite-demo-1.4.4/HypeReader-iOS-1.2.3-UNSIGNED-device-archive.zip) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
 
@@ -41,6 +41,10 @@ their own introduction. Windows and Mac explain the Packager workflow. Guides
 use green highlights and Back/Next controls. Phone guides scroll controls above
 the instruction card. The Packager uses one opaque native card and an outline,
 so dimming windows cannot cover the instructions or intercept clicks.
+
+## Try Cuprite
+
+The optional final home-tour step offers **Try Cuprite demo**, after the own-data controls. The 5.9 MB example is included: no download, account or file picker is needed. Tap pixels, compare spectra and save practice notes. Source: [NASA/JPL AVIRIS](https://aviris.jpl.nasa.gov/data/free_data.html). This scan-geometry example has no map transform; GPS requires a georeferenced package.
 
 ## Compare two spectra
 
