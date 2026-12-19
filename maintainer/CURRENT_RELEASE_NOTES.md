@@ -1,11 +1,15 @@
-# HypeReader: new field interface and spectrum comparison
+# HypeReader: guided tours
 
-- Graphite/green Light/Dark appearance across the apps and desktop Packager.
-- Minimal HypeReader icon and compact controls.
-- Pin a spectrum, compare another pixel and export A/B spectra with their coordinates/settings.
-- Existing package compatibility, scientific processing and saved-note format retained.
-- Updated illustrated PDF guide, including the 25 tested product imports.
+Optional first-use guides now highlight the controls on Android, iOS, Windows and Mac.
+Use Back/Next, Skip or Done, and replay with Quick tour. Mobile home and viewer
+have separate introductions. The Android update also removes a home-thumbnail
+wait before opening validated packages.
 
-Windows/macOS Packager 1.5.0; Android 1.4.0; iOS 1.2.0 (build 3).
-The iOS file is an unsigned Xcode archive for the publisher to sign. Store submission
-is separate. See the download page and build-status document for installation details.
+- Android 1.4.2
+- Windows/macOS Packager 1.5.1
+- iOS 1.2.1 (build 4), unsigned archive for Apple signing
+- User guide PDF, edition 2.0
+
+The guide and video remain available from the download page. See docs/STATUS.md
+for executed checks and installation requirements. The new Windows tutorial was
+cross-built; its native Windows visual check has not been performed.

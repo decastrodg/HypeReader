@@ -25,8 +25,7 @@ Requires Android 7 or newer.
 
 ### If Android says “App not installed”
 
-The new APK uses the same certificate as the previous 1.3.0 download and can
-update that version normally. If Android rejects another existing installation,
+The current APK retains the certificate used by previous GitHub APK downloads. If Android rejects another existing installation,
 report the installed version and exact message before uninstalling. Export your
 field notes as JSON and keep source packages outside app-private storage before
 any installation change that could remove local data.
@@ -34,7 +33,7 @@ any installation change that could remove local data.
 ## iPhone / iPad
 
 Download the **iOS build (signing required)** from the [downloads page](../README.md)
-to a Mac with Xcode. Extract the ZIP to obtain `HypeReader-iOS-unsigned.xcarchive`,
+to a Mac with Xcode. Extract the ZIP to obtain a `.xcarchive` folder,
 which contains the compiled HypeReader app.
 
 This is an unsigned Xcode archive. It must be signed with an appropriate Apple
@@ -56,3 +55,7 @@ valid coordinates and covers your location.
 Light/Dark saves appearance. Pin reference retains spectrum A; subsequent taps update B.
 Both curves share the selected interval, flagged-band mask and continuum settings.
 Options includes an A/B comparison CSV export.
+
+## Guided introduction
+
+Quick tour appears on first use and can be reopened with **Quick tour**. Use **Back**, **Next**, **Skip** or **Done**. The phone home and viewer have separate introductions; opening another dataset does not repeat a completed guide.
