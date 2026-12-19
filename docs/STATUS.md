@@ -2,23 +2,22 @@
 
 | Target | Version | Executed checks |
 | --- | --- | --- |
-| Windows Packager | 1.5.1 | Cross-built with the previously validated Windows runtime; embedded source hashes checked. New tutorial not visually checked on Windows. |
-| Mac Packager | 1.5.1 | 18 product and native Tk GUI tests passed; one Windows-only check skipped. |
-| Android Mobile | 1.4.2 | 42 JVM tests passed, one optional audit skipped; 2 guided-tour and 9 viewer/opening emulator tests passed. |
-| iOS Mobile | 1.2.1 (4) | 16 Swift tests, simulator build/launch, unsigned device archive and standalone publisher build/tests passed; guided steps checked in the simulator. |
+| Windows Packager | 1.5.2 | Native Windows build; 22 product and Tk GUI tests passed, including opacity, hit testing and normal navigation bindings in both appearances. Embedded source hashes match. |
+| Mac Packager | 1.5.2 | 21 product and native Tk GUI tests passed; one Windows-only check skipped. Opaque card visually checked in the executable. Ad-hoc signed. |
+| Android Mobile | 1.4.3 (10) | JVM tests passed; both guided-tour tests passed at 320 dp width with default and 1.3 font scale. Tests inject pointer taps and check entire control bounds above the card. |
+| iOS Mobile | 1.2.2 (5) | 16 Swift tests, simulator build/launch and unsigned device archive passed. Seven viewer steps checked in the simulator; comparison control is visible above the card. Dark home tour visually checked. |
 
-The optional Quick tour highlights the actual controls. Home and viewer have
-separate first-use introductions; Skip/Done dismiss the guide and Quick tour replays it.
-The Android update also lets a validated package open before its optional home
-thumbnail finishes. The existing Light/Dark controls, spectra comparison and
-package compatibility are retained.
+Quick tour is optional, appears on first use and can be replayed. Phone home and
+viewer retain their separate first-use flags. The fix reserves space for the
+instruction card and scrolls after layout. Desktop uses one opaque native card,
+an in-window target outline and no competing native dimming windows.
 
 Desktop builds are unsigned/ad-hoc signed; the Mac app is not notarized.
 The iOS archive requires Apple signing before installation. Store submission and
 physical-phone acceptance remain separate from compiler, unit and emulator checks.
-The downloadable Android APK retains the previous GitHub APK signing certificate.
-Simulated locations are not physical GPS accuracy validation.
+The downloadable Android APK retains the certificate used by previous GitHub APKs.
+This update was not tested on a physical Android handset or iPhone.
 
-Scientific benchmarks in the paper and supplement retain their recorded frozen
-versions. These software checks do not replace them with new performance claims.
-Only current downloads are public; the application source repositories remain private.
+Scientific benchmarks retain their frozen recorded versions. This tour fix changes
+neither package formats nor the spectral analysis implementations. Source
+repositories and publisher files remain private; only current downloads are public.

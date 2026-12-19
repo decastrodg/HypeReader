@@ -11,10 +11,10 @@ georeferenced imagery and save field notes on your phone.
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.5.1 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/guided-tours-1.4.2/HypeReader-Packager-1.5.1-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.5.1 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/guided-tours-1.4.2/HypeReader-Packager-1.5.1-macOS-arm64.zip) |
-| Mobile app | Android | 1.4.2 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/guided-tours-1.4.2/HypeReader-Mobile-1.4.2.apk) |
-| Mobile app | iPhone / iPad | 1.2.1 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/guided-tours-1.4.2/HypeReader-iOS-1.2.1-UNSIGNED-device-archive.zip) |
+| Packager | Windows x64 | 1.5.2 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-Packager-1.5.2-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.5.2 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-Packager-1.5.2-macOS-arm64.zip) |
+| Mobile app | Android | 1.4.3 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-Mobile-1.4.3.apk) |
+| Mobile app | iPhone / iPad | 1.2.2 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/tour-fix-1.4.3/HypeReader-iOS-1.2.2-UNSIGNED-device-archive.zip) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
 
@@ -38,7 +38,9 @@ comparison, continuum methods, GPS, field notes and all 25 tested input imports.
 On first use, a short guide highlights the controls. **Skip** or **Done** closes it;
 **Quick tour** opens it again whenever needed. Mobile home and viewer each have
 their own introduction. Windows and Mac explain the Packager workflow. Guides
-use the same green highlights, dimmed background and Back/Next controls.
+use green highlights and Back/Next controls. Phone guides scroll controls above
+the instruction card. The Packager uses one opaque native card and an outline,
+so dimming windows cannot cover the instructions or intercept clicks.
 
 ## Compare two spectra
 
