@@ -5,16 +5,16 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New:** loading bars show measured progress for each phase on Android, iOS, Windows and Mac. Percentages count bytes, tiles, channels or rows; opaque operations show their current stage. The offline 224-band Cuprite example remains included.
+**New:** loading bars show measured progress for each phase on Android, iOS, Windows and Mac. Percentages count bytes, tiles, channels or rows; opaque operations show their current stage. The included Cuprite example now preserves its real map grid and band-quality flags, with clear GPS coverage feedback.
 
 ## Downloads
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.5.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/measured-progress-1.4.5/HypeReader-Packager-1.5.4-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.5.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/measured-progress-1.4.5/HypeReader-Packager-1.5.4-macOS-arm64.zip) |
-| Mobile app | Android | 1.4.5 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/measured-progress-1.4.5/HypeReader-Mobile-1.4.5.apk) |
-| Mobile app | iPhone / iPad | 1.2.4 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/measured-progress-1.4.5/HypeReader-iOS-1.2.4-UNSIGNED-device-archive.zip) |
+| Packager | Windows x64 | 1.5.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.5.4-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.5.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.5.4-macOS-arm64.zip) |
+| Mobile app | Android | 1.4.6 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.4.6.apk) |
+| Mobile app | iPhone / iPad | 1.2.5 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.2.5-UNSIGNED-device-archive.zip) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
 
@@ -48,7 +48,7 @@ Percentages apply to the named phase: one phase reaches 100% before the next sta
 
 ## Try Cuprite
 
-The optional final home-tour step offers **Try Cuprite demo**, after the own-data controls. The 5.9 MB example is included: no download, account or file picker is needed. Tap pixels, compare spectra and save practice notes. Source: [NASA/JPL AVIRIS](https://aviris.jpl.nasa.gov/data/free_data.html). This scan-geometry example has no map transform; GPS requires a georeferenced package.
+The optional final home-tour step offers **Try Cuprite demo**, after the own-data controls. The 5.2 MB example is included: no download, account or file picker is needed. Tap pixels, compare spectra and save practice notes. Source: [NASA/JPL AVIRIS](https://aviris.jpl.nasa.gov/data/free_data.html). The image covers a small area in Nevada, USA, and preserves its source UTM 11N/WGS84 grid, rotation and band-quality mask. A fresh phone fix outside this image is labelled “GPS active · Outside this image”; the phone marker appears only inside coverage. Waiting, invalid and stale fixes are distinct states.
 
 ## Compare two spectra
 

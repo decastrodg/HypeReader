@@ -4,8 +4,8 @@
 | --- | --- | --- |
 | Windows Packager | 1.5.4 | Native build; 27 product/Tk GUI tests passed after the palette correction. Embedded source hashes verified before publishing. |
 | Mac Packager | 1.5.4 | 26 product/Tk GUI tests passed; one Windows-only test skipped. App bundle signature verified. |
-| Android | 1.4.5 (12) | 50 JVM tests (one optional audit skipped), no failures; six API 35 instrumentation tests passed on a 320 dp wide emulator. Lint: zero errors. |
-| iOS | 1.2.4 (7) | 21 Swift tests passed; simulator build and unsigned device archive; publisher verification passes unit, simulator and device checks. |
+| Android | 1.4.6 (13) | 52 JVM tests (one optional audit skipped), no failures; eight API 35 instrumentation tests passed on a 320 dp wide emulator. Lint: zero errors. |
+| iOS | 1.2.5 (8) | 22 Swift tests passed; simulator build and unsigned device archive; publisher verification passes unit, simulator and device checks. |
 
 Progress uses actual bytes, tile groups, channels or rows for the named phase.
 Unknown totals and opaque decoders remain indeterminate. Regressions cover copy
@@ -15,7 +15,9 @@ checks confirm the same MHC and PNG bytes with progress enabled.
 The Windows theme no longer requires the lazily loaded palette.tcl helper;
 explicit widget and ttk colors retain the approved Light/Dark appearance.
 
-The credited offline Cuprite sample is unchanged and has no map transform.
+The included Cuprite sample now preserves its real EPSG:32611 affine and rotation.
+Native mapping agrees with independent rasterio/PROJ coordinates. Simulated
+inside/outside GPS states passed; this is not a field accuracy measurement.
 Package format, calibration, continuum algorithms and frozen benchmark resources
 are unchanged. These builds have not been accepted on a physical phone. The iOS
 archive needs Apple signing; Mac is ad-hoc signed, not notarized. Store review and

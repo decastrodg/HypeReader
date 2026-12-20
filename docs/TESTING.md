@@ -11,10 +11,16 @@ Use the installed HypeReader app. No account or separate sample download is need
 7. Open **Field notes**, mark a point or draw a box, write a practice note and save it. Reopen the sample and confirm that the note remains. A box annotation does not average spectra.
 8. Switch Light/Dark and reopen Quick tour. Report hidden controls, crashes, misleading loading states or readability problems with your phone model and the steps to reproduce them.
 
-The included sample is a small NASA/JPL AVIRIS Cuprite window, 128 × 128 pixels
-with all 224 source bands. It has no geographic transform: GPS cannot place your
-phone on this example. Test GPS separately with a georeferenced package that
-covers your real location. Package opening indicators also apply to your own files.
+The included sample is a georeferenced NASA/JPL AVIRIS Cuprite tutorial window,
+128 × 128 pixels with all 224 native bands and a 170-good-band quality mask.
+It covers Cuprite Hills, Nevada, USA. Enable GPS and wait for a fresh fix:
+outside this small image, expect **GPS active · Outside this image**, with no
+phone marker. Within coverage, expect **On image** and the phone marker.
+Permission denial, waiting, invalid/stale fixes and missing package geometry
+are separate states. Do not travel to Cuprite for this test: check outside
+coverage from your location, and use your own local georeferenced package
+for an on-image field check. No release includes a simulated location.
+Package opening indicators also apply to your own files.
 
 [Support and feedback](https://github.com/decastrodg/HypeReader/issues).
 Report what actually worked or failed; no favorable review is required.
