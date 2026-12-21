@@ -1,6 +1,6 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated December 8, 2026.** This policy describes HypeReader Mobile for Android 1.4.0 and iOS 1.2.0.
+**Updated December 21, 2026.** This policy describes HypeReader Mobile for Android 1.4.6 and iOS 1.2.5.
 
 
 ## About the app
