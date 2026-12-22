@@ -5,14 +5,16 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New:** loading bars show measured progress for each phase on Android, iOS, Windows and Mac. Percentages count bytes, tiles, channels or rows; opaque operations show their current stage. The included Cuprite example now preserves its real map grid and band-quality flags, with clear GPS coverage feedback.
+**New in Packager 1.6.0:** clearer file/folder selection, full-scene versus test-crop
+choices with real output dimensions, optional previews, simpler coordinate inputs,
+safe cancellation and an updated in-app Quick tour. Android and iOS are unchanged.
 
 ## Downloads
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.5.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.5.4-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.5.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.5.4-macOS-arm64.zip) |
+| Packager | Windows x64 | 1.6.0 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.6.0-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.6.0 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.6.0-macOS-arm64.zip) |
 | Mobile app | Android | 1.4.6 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.4.6.apk) |
 | Mobile app | iPhone / iPad | 1.2.5 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.2.5-UNSIGNED-device-archive.zip) |
 
@@ -34,6 +36,12 @@ The 18-page guide explains each workflow and control, including Light/Dark,
 comparison, continuum methods, GPS, field notes and all 25 tested input imports.
 
 ## Quick tour
+
+Packager 1.6.0 uses **Choose source file…**, **Choose scene folder…**, **Review /
+add metadata…**, and explicit **Full scene / Center test crop** choices. Its in-app
+tour follows those controls and scrolls each target into view. The PDF and video
+still show the earlier desktop layout; mobile instructions and package format are
+unchanged. The updated desktop tour is the current control reference.
 
 On first use, a short guide highlights the controls. **Skip** or **Done** closes it;
 **Quick tour** opens it again whenever needed. Mobile home and viewer each have

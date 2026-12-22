@@ -22,3 +22,11 @@ A phase at 100% does not mean the next phase has completed. Overall Ready appear
 only after successful completion. Failed or canceled work must not show Ready;
 retry resets the progress state. Existing image orientation, tile data, wavelengths,
 calibration, GPS mapping and continuum algorithms are retained.
+
+## Packager 1.6.0 cancellation
+
+Cancel operation stops at the next safe progress checkpoint. An opaque library
+call may finish first. Cancellation is disabled during final publication or PNG
+commit. Package staging is cleaned on cancellation and existing packages are kept.
+Closing a busy window requests cancellation where supported; close again after it
+stops. The in-app Quick tour follows the revised desktop controls.

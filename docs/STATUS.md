@@ -2,8 +2,8 @@
 
 | Target | Version | Verification |
 | --- | --- | --- |
-| Windows Packager | 1.5.4 | Native build; 27 product/Tk GUI tests passed after the palette correction. Embedded source hashes verified before publishing. |
-| Mac Packager | 1.5.4 | 26 product/Tk GUI tests passed; one Windows-only test skipped. App bundle signature verified. |
+| Windows Packager | 1.6.0 | Native Windows build and cross-platform CI passed; Windows Tk GUI tests passed. Executable payload/source checks recorded. Manual end-user executable launch not performed here. |
+| Mac Packager | 1.6.0 | 37 tests passed; one Windows-only test skipped. Bundled app smoke test passed (export, PNG, Light/Dark, Quick tour); signature verified. |
 | Android | 1.4.6 (13) | 52 JVM tests (one optional audit skipped), no failures; eight API 35 instrumentation tests passed on a 320 dp wide emulator. Lint: zero errors. |
 | iOS | 1.2.5 (8) | 22 Swift tests passed; simulator build and unsigned device archive; publisher verification passes unit, simulator and device checks. |
 
