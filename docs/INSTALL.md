@@ -18,27 +18,27 @@ This preview is not notarized; see [build status](STATUS.md).
 
 Requires Android 7 or newer.
 
-1. Download the Android APK on your phone.
+1. Download **HypeReader-Mobile-1.5.1.apk** on your phone.
 2. Open the downloaded file.
 3. If Android asks, allow your browser or file manager to install this app.
 4. Follow the installation prompts, then open HypeReader.
 
 ### If Android says “App not installed”
 
-The current APK retains the certificate used by previous GitHub APK downloads. If Android rejects another existing installation,
+The 1.5.1 APK retains the certificate used by the 1.5.0 GitHub APK. If Android rejects another existing installation,
 report the installed version and exact message before uninstalling. Export your
 field notes as JSON and keep source packages outside app-private storage before
 any installation change that could remove local data.
 
 ## iPhone / iPad
 
-Download the **iOS build (signing required)** from the [downloads page](../README.md)
-to a Mac with Xcode. Extract the ZIP to obtain a `.xcarchive` folder,
-which contains the compiled HypeReader app.
+Install from the [App Store](https://apps.apple.com/app/id6850416683). The store
+version is managed separately from GitHub's Android APK. The next iOS source
+version 1.3.1 includes the coordinate controls; this Android APK release does not
+replace the iPhone binary.
 
-This is an unsigned Xcode archive. It must be signed with an appropriate Apple
-provisioning profile before installation on an iPhone or iPad. Opening the ZIP
-on a phone does not install it. An App Store or TestFlight link is not available yet.
+The optional unsigned Xcode archive on the downloads page is for a Mac with Xcode
+and authorized Apple signing. Opening that ZIP on an iPhone does not install it.
 
 ## Open your imagery
 
@@ -59,3 +59,11 @@ Options includes an A/B comparison CSV export.
 ## Guided introduction
 
 Quick tour appears on first use and can be reopened with **Quick tour**. Use **Back**, **Next**, **Skip** or **Done**. The phone home and viewer have separate introductions; opening another dataset does not repeat a completed guide.
+
+## Check the installed Android version
+
+After installing the 1.5.1 APK, open a package: **Go to…** appears in **Location**
+below the image. Android's app-information screen should show version **1.5.1**.
+Direct APK and Google Play installations use separate application identities. If
+two icons are present, check which installation you opened. Use the same channel
+for updates to that installation; keep notes backed up through Export JSON.

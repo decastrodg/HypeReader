@@ -5,7 +5,11 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New mobile update:** searchable display bands, bundled IBM Plex typography,
+**Android 1.5.1:** **Go to…** accepts coordinates or a Google Maps pin link,
+shows a reviewed target on the image and can save a point note. Image, Location
+and Spectrum controls are grouped; the cyan target stays separate from phone GPS.
+
+The mobile app also includes searchable display bands, bundled IBM Plex typography,
 and **Layers** for prepared maps and planned GIS points, lines and polygons.
 Maps support opacity and class legends; planned features remain separate from
 field notes. Light/Dark, spectrum comparison, continuum and GPS remain available.
@@ -20,17 +24,19 @@ and navigation image. Store updates may take time to appear after review.
 | --- | --- | --- | --- |
 | Packager | Windows x64 | 1.7.1 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.1-Windows-x64.exe) |
 | Packager | macOS ARM64 | 1.7.1 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.1-macOS-arm64.zip) |
-| Mobile app | Android | 1.5.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.5.0.apk) |
+| Mobile app | Android | 1.5.1 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.5.1.apk) |
 | Mobile app | iPhone / iPad | App Store | [Install on the App Store](https://apps.apple.com/app/id6850416683) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
 
 **Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
-**iPhone/iPad:** install from the App Store. The 1.3.0 update has been submitted for review;
-the store may still show 1.2.5 while Apple reviews it. For an Apple-signed local
-build, an [unsigned Xcode archive (1.3.0)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.3.0-UNSIGNED-device-archive.zip)
-is also available. The ZIP itself does not install on a phone.
+**iPhone/iPad:** install from the App Store. Its release process is separate from
+the Android APK download. An [unsigned Xcode archive (1.3.0)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.3.0-UNSIGNED-device-archive.zip)
+is available for authorized Apple-signed local builds; that ZIP does not install
+on a phone. Coordinate-entry controls are included in the next iOS source version
+1.3.1 and are not added to the App Store binary by this Android release.
+
 
 [Installation](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 
@@ -63,6 +69,20 @@ their own introduction. Windows and Mac explain the Packager workflow. Guides
 use green highlights and Back/Next controls. Phone guides scroll controls above
 the instruction card. The Packager uses one opaque native card and an outline,
 so dimming windows cannot cover the instructions or intercept clicks.
+
+## Go to coordinates or a Maps pin
+
+In Android **1.5.1**, open a package and choose **Go to…** below the image.
+Paste decimal **latitude, longitude** in WGS84 or a supported Google Maps pin link.
+Choose **Review point**, confirm the coordinates, then **Show on image** or
+**Save point note…**. The cyan target is independent of the blue phone GPS marker.
+The package must have usable geometry and cover the requested point.
+
+Coordinate pairs and full supported pin links work offline. Short links offer
+**Resolve short link online** with a disclosure; only that action sends the shared
+link to Google. Camera centres, routes and ambiguous named-place links ask for
+copied coordinates instead. Existing spectrum, comparison and continuum tools
+remain available. The PDF/video precede this control; use the updated Quick tour.
 
 ## Maps and planned targets
 
