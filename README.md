@@ -5,13 +5,14 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New in Packager 1.7.1:** task tabs, Light/Dark with bundled IBM Plex fonts,
-custom rectangle/polygon crops, your own navigation map, GIS field-plan imports
-and a rewritten in-app Quick tour. Android and iOS downloads are unchanged.
+**New mobile update:** searchable display bands, bundled IBM Plex typography,
+and **Layers** for prepared maps and planned GIS points, lines and polygons.
+Maps support opacity and class legends; planned features remain separate from
+field notes. Light/Dark, spectrum comparison, continuum and GPS remain available.
 
-**Compatibility:** current phone apps read the cube and optional navigation PNG.
-Extra planned points, polygons and map layers are packaged for the **next mobile
-reader update** and are not displayed by the current downloads.
+**Compatibility:** field layers require **Android 1.5.0 or iOS 1.3.0**. Prepare
+and copy the complete folder with Packager 1.7.1. Older apps still read its cube
+and navigation image. Store updates may take time to appear after review.
 
 ## Downloads
 
@@ -19,16 +20,17 @@ reader update** and are not displayed by the current downloads.
 | --- | --- | --- | --- |
 | Packager | Windows x64 | 1.7.1 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.1-Windows-x64.exe) |
 | Packager | macOS ARM64 | 1.7.1 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.1-macOS-arm64.zip) |
-| Mobile app | Android | 1.4.6 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.4.6.apk) |
-| Mobile app | iPhone / iPad | 1.2.5 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.2.5-UNSIGNED-device-archive.zip) |
+| Mobile app | Android | 1.5.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.5.0.apk) |
+| Mobile app | iPhone / iPad | App Store | [Install on the App Store](https://apps.apple.com/app/id6850416683) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
 
 **Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
-**iPhone/iPad:** the download is an Xcode archive for Apple signing. The publisher
-completes installation/distribution through Xcode; opening the ZIP on an iPhone
-does not install it. [iOS instructions](docs/INSTALL.md#iphone--ipad).
+**iPhone/iPad:** install from the App Store. The 1.3.0 update has been submitted for review;
+the store may still show 1.2.5 while Apple reviews it. For an Apple-signed local
+build, an [unsigned Xcode archive (1.3.0)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.3.0-UNSIGNED-device-archive.zip)
+is also available. The ZIP itself does not install on a phone.
 
 [Installation](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
 
@@ -49,7 +51,7 @@ Custom areas accept pixel bounds, coordinate bounds with a CRS, or a drawn
 polygon. Planning inputs accept CSV, WGS84 GeoJSON, KML/KMZ and shapefiles exported
 from GIS software. Google Maps pins are checked and explicitly confirmed; camera
 centres and routes are not imported as points. Additional GeoTIFF maps include
-lightweight PNG overviews for future mobile layer display. A custom navigation
+lightweight PNG overviews for the mobile Layers panel. A custom navigation
 image changes the displayed map, never the cube's spectra.
 
 The PDF and video still show the earlier desktop layout. Use the updated desktop
@@ -61,6 +63,15 @@ their own introduction. Windows and Mac explain the Packager workflow. Guides
 use green highlights and Back/Next controls. Phone guides scroll controls above
 the instruction card. The Packager uses one opaque native card and an outline,
 so dimming windows cannot cover the instructions or intercept clicks.
+
+## Maps and planned targets
+
+Prepare maps and GIS points/lines/polygons in Packager 1.7.1, then open the complete
+exported folder in Android 1.5.0 or iOS 1.3.0. Choose **Layers** to select a map,
+adjust opacity, inspect its legend or search a planned target and **View on image**.
+Targets outside the image keep their coordinates and properties. Use **Field notes**
+to record new observations; planned targets remain separate. Image taps always
+read spectra from the MHC cube, even while another map is displayed.
 
 ## Loading progress
 
