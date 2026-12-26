@@ -72,5 +72,14 @@ class ReleaseCatalogTest(unittest.TestCase):
         self.save(data)
         with self.assertRaises(ValueError):verify.verify()
 
+    def test_approved_demo_is_accepted_without_allowing_arbitrary_zip_files(self):
+        data=copy.deepcopy(self.catalog);item=data['assets'][0]
+        item.update(asset='HypeReader-Cuprite-demo-v2.zip',kind='sample_package')
+        (self.root/'assets/current'/item['asset']).write_bytes(self.bytes)
+        self.save(data)
+        self.assertEqual(verify.verify(assets=self.root/'assets'),data)
+        item['asset']='source.zip';self.save(data)
+        with self.assertRaises(ValueError):verify.verify()
+
 
 if __name__=='__main__':unittest.main()

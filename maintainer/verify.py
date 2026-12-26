@@ -14,7 +14,7 @@ def verify(workspace=False, assets=None):
     for item in catalog['assets']:
         if item['group'] != 'current':
             raise ValueError('Only current downloads may appear in the public catalog.')
-        if item.get('kind') not in {'executable','application_zip','debug_apk','unsigned_device_archive','documentation_pdf'}:
+        if item.get('kind') not in {'executable','application_zip','debug_apk','unsigned_device_archive','documentation_pdf','sample_package'}:
             raise ValueError('Only application builds and the user guide may be public; keep application source private.')
         expected_tag=catalog['current_tag']
         if item['tag']!=expected_tag:
@@ -24,6 +24,8 @@ def verify(workspace=False, assets=None):
             raise ValueError('Release asset must be a basename: '+name)
         if item['kind']=='documentation_pdf' and name!='hypereader_guide.pdf':
             raise ValueError('Unexpected documentation PDF.')
+        if item['kind']=='sample_package' and name!='HypeReader-Cuprite-demo-v2.zip':
+            raise ValueError('Unexpected sample package; only the approved Cuprite demo may be public.')
         key=(item['group'],name)
         if key in seen:raise ValueError('Duplicate release asset: '+name)
         seen.add(key)

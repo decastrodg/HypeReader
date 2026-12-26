@@ -5,16 +5,20 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New in Packager 1.6.0:** clearer file/folder selection, full-scene versus test-crop
-choices with real output dimensions, optional previews, simpler coordinate inputs,
-safe cancellation and an updated in-app Quick tour. Android and iOS are unchanged.
+**New in Packager 1.7.1:** task tabs, Light/Dark with bundled IBM Plex fonts,
+custom rectangle/polygon crops, your own navigation map, GIS field-plan imports
+and a rewritten in-app Quick tour. Android and iOS downloads are unchanged.
+
+**Compatibility:** current phone apps read the cube and optional navigation PNG.
+Extra planned points, polygons and map layers are packaged for the **next mobile
+reader update** and are not displayed by the current downloads.
 
 ## Downloads
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.6.0 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.6.0-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.6.0 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.6.0-macOS-arm64.zip) |
+| Packager | Windows x64 | 1.7.1 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.1-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.7.1 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.1-macOS-arm64.zip) |
 | Mobile app | Android | 1.4.6 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.4.6.apk) |
 | Mobile app | iPhone / iPad | 1.2.5 | [Download iOS build (signing required)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.2.5-UNSIGNED-device-archive.zip) |
 
@@ -37,11 +41,19 @@ comparison, continuum methods, GPS, field notes and all 25 tested input imports.
 
 ## Quick tour
 
-Packager 1.6.0 uses **Choose source file…**, **Choose scene folder…**, **Review /
-add metadata…**, and explicit **Full scene / Center test crop** choices. Its in-app
-tour follows those controls and scrolls each target into view. The PDF and video
-still show the earlier desktop layout; mobile instructions and package format are
-unchanged. The updated desktop tour is the current control reference.
+Packager 1.7.1 follows **Source → Area → Field plan → Navigation image → Export**.
+Its eight-step tour opens and scrolls the relevant task before highlighting the
+control. Full scene stays the default, and preview generation stays optional.
+
+Custom areas accept pixel bounds, coordinate bounds with a CRS, or a drawn
+polygon. Planning inputs accept CSV, WGS84 GeoJSON, KML/KMZ and shapefiles exported
+from GIS software. Google Maps pins are checked and explicitly confirmed; camera
+centres and routes are not imported as points. Additional GeoTIFF maps include
+lightweight PNG overviews for future mobile layer display. A custom navigation
+image changes the displayed map, never the cube's spectra.
+
+The PDF and video still show the earlier desktop layout. Use the updated desktop
+tour for the current controls; the PDF was not changed in this update.
 
 On first use, a short guide highlights the controls. **Skip** or **Done** closes it;
 **Quick tour** opens it again whenever needed. Mobile home and viewer each have
@@ -69,8 +81,7 @@ Use **Replace reference**, **Clear comparison** or export the A/B comparison CSV
 [![Watch the HypeReader tutorial](https://i.ytimg.com/vi/MRm7PnfzDCA/hqdefault.jpg)](https://youtu.be/MRm7PnfzDCA)
 
 [Watch the complete tutorial](https://youtu.be/MRm7PnfzDCA). English written instructions
-follow a real EMIT product from desktop packaging to mobile inspection. The PDF
-covers the updated interface and comparison controls.
+follow a real EMIT product from desktop packaging to mobile inspection. The PDF covers mobile inspection and comparison; use the in-app Packager tour for the current desktop controls.
 
 ## Use your data
 

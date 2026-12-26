@@ -5,27 +5,27 @@
   "current_tag": "georeferenced-cuprite-1.4.6",
   "assets": [
     {
-      "asset": "HypeReader-Packager-1.6.0-Windows-x64.exe",
+      "asset": "HypeReader-Packager-1.7.1-Windows-x64.exe",
       "platform": "Windows x64",
-      "version": "1.6.0",
+      "version": "1.7.1",
       "kind": "executable",
       "group": "current",
       "tag": "georeferenced-cuprite-1.4.6",
-      "bytes": 89175040,
-      "sha256": "6895f95d07b24b78b88daee16c5aff148a0eccabdd9274d7db50fa922177d4b8",
-      "status": "38 native Windows tests and native build passed; embedded source hashes verified; manual executable launch not performed.",
+      "bytes": 89547776,
+      "sha256": "2ec0116b2de6649b8ee6a5247b833b135280da77df40125a6ec51a80f1c41821",
+      "status": "72 native Windows tests passed; same tested runtime used for local Windows cross-build; all 15 embedded source modules, fonts and licenses match; manual end-user EXE launch not performed.",
       "installable_iphone_file": false
     },
     {
-      "asset": "HypeReader-Packager-1.6.0-macOS-arm64.zip",
+      "asset": "HypeReader-Packager-1.7.1-macOS-arm64.zip",
       "platform": "macOS ARM64",
-      "version": "1.6.0",
+      "version": "1.7.1",
       "kind": "application_zip",
       "group": "current",
       "tag": "georeferenced-cuprite-1.4.6",
-      "bytes": 76677566,
-      "sha256": "12f2394963c696da3dae0f33a91690bcf527c8e65fa8044780dfd8ca6bbc3070",
-      "status": "37 native Mac tests passed, 1 Windows-only skip; bundled app export, PNG, Light/Dark and Quick tour smoke passed; signature verified.",
+      "bytes": 72773650,
+      "sha256": "6e4710ac8e2b2e625c9a683f51f296b0d0b3cca958d89fd354a3bbb27674286f",
+      "status": "71 native Mac tests passed, 1 Windows-only skip; frozen app export, field maps/PNG, typography, both themes, tour and editors passed; ad-hoc signature verified.",
       "installable_iphone_file": false
     },
     {
