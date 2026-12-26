@@ -1,6 +1,6 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated December 21, 2026.** This policy describes HypeReader Mobile for Android 1.4.6 and iOS 1.2.5.
+**Updated 2026.** This policy covers Android 1.5.1 from GitHub and the iOS 1.3.1 source update. Earlier store builds provide the same local package/notes workflow but may not include the coordinate-entry and optional online link-resolution feature described below.
 
 
 ## About the app
@@ -22,6 +22,12 @@ The app requests permission to use location while you use it, after you enable i
 When a usable recent fix is available while creating a note, that note can also save the phone's latitude, longitude, timestamp, reported accuracy and simulated-location flag. Phone location is separate from the coordinates of the point or box marked on the image.
 
 You can turn GPS off inside the app or revoke permission in your device settings. Image viewing and spectral inspection do not require location permission. Turning location off does not erase coordinates already saved in notes or exports.
+
+## Entered coordinates and optional Google Maps links
+
+Coordinates and full supported Google Maps pin links are interpreted locally. They do not enable phone GPS or supply georeferencing for an image. A transient target stays in the open viewer; saving a point note retains the entered target coordinate, image pixel and note text in the local notebook and any exports you choose.
+
+Short Maps links need a separate, optional **Resolve short link online** action. The app explains this before the request. When selected, the shared URL and ordinary connection information, including your IP address, reach Google's Maps redirect servers. A shared link can itself encode a place or identifier; only resolve a link you intend to send to Google. HypeReader does not attach your phone GPS, image files, spectra or notes. Requests use HTTPS, bounded redirects to approved Maps hosts, and no app login, advertising identifier or app cookie jar. The app does not download a Google basemap. Copying coordinates instead allows this feature to work offline. Google's processing is governed by [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ## Exports, file providers and backups
 
