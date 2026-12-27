@@ -1,6 +1,6 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated 2026.** This policy covers Android 1.5.3 from GitHub and the iOS 1.3.3 source/unsigned archive. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
+**Updated 2026.** This policy covers Android1.5.3 and iOS1.3.3, including the updates submitted to their respective stores. Availability in each store depends on review and release. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
 
 
 ## About the app
@@ -28,6 +28,8 @@ You can turn GPS off inside the app or revoke permission in your device settings
 Coordinates and full supported Google Maps or Apple Maps pin links are interpreted locally. They do not enable phone GPS or supply georeferencing for an image. A transient target stays in the open viewer; saving a point note retains the entered target coordinate, image pixel and note text in the local notebook and any exports you choose.
 
 Short Maps links need a separate, optional **Resolve short link online** action. The app explains this before the request. When selected, the shared URL and ordinary connection information, including your IP address, reach the selected provider's Maps redirect servers (Apple or Google), as identified in the app. A shared link can itself encode a place or identifier; only resolve a link you intend to send to that provider. HypeReader does not attach your phone GPS, image files, spectra or notes. Requests use HTTPS, bounded redirects to approved Maps hosts, and no app login, advertising identifier or app cookie jar. The app does not download a basemap. Copying coordinates instead allows this feature to work offline. Provider processing is governed by [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/) or [Google’s Privacy Policy](https://policies.google.com/privacy), as applicable.
+
+Store privacy declarations referring to other user-generated content cover the shared Maps link used in that optional online action. Local imagery, spectra, field-note text and phone GPS are not automatically sent with it.
 
 ## Exports, file providers and backups
 

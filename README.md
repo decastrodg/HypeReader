@@ -35,8 +35,9 @@ and navigation image. Store updates may take time to appear after review.
 the Android APK download. An [unsigned Xcode archive (1.3.3)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.3.3-UNSIGNED-device-archive.zip)
 is available for authorized Apple-signed local builds; that ZIP does not install
 on a phone. iOS 1.3.3 (12) includes coordinate entry and Apple Maps pins in the
-updated private source and unsigned archive. The App Store binary was not changed
-by this GitHub update.
+updated private source and unsigned archive. iOS1.3.3(12) has been submitted to Apple and is awaiting review. The App Store
+continues serving the approved version until the update is released. Android1.5.3(17)
+has been submitted to the existing Google Play closed test; the GitHub APK is already available.
 
 
 [Installation](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
