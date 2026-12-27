@@ -1,14 +1,11 @@
 # HypeReader — current downloads
 
-Packager 1.7.1 is the desktop field-preparation update for Windows and macOS.
+- Android1.5.2(16), iOS source/unsigned archive1.3.2(11): coordinates and Google/Apple Maps pins; review a target, show it, use its pixel as reference A, or save a point note. Reopen Go to for current-target actions. B and phone GPS remain independent.
+- Explicit iOS buttons, keyboard-safe Save/Cancel/Done, Light/Dark editors and clearer searchable display-band rows.
+- Included Cuprite demo adds display maps and a credited buddingtonite reference ROI, with an inspection target. This is reference data, not an automatic mineral classifier.
+- Packager1.7.2 Windows/macOS: Apple pin support and corrected online permission/link resolution. Frozen Mac HTTPS uses system certificate trust; both platform checks passed.
+- Existing standalone Android certificate/ID retained. Only current downloads are offered.
+- iPhone/iPad installation remains through the App Store. The unsigned archive needs Apple signing. These GitHub updates do not replace either store submission.
+- User guide PDF and tutorial video are unchanged. Use the updated in-app Quick tour for current controls.
 
-- Task tabs, bundled IBM Plex Sans / Mono, saved Light/Dark and a tab-aware eight-step Quick tour.
-- Full scene, center test, entered pixel/CRS bounds, rectangle and polygon-mask area selection.
-- Confirmed Google Maps pins and CSV, GeoJSON, KML/KMZ and shapefile planning imports. Native ArcGIS/QGIS projects require a GIS export.
-- Additional georeferenced maps, legends and native mobile PNG overviews in an optional versioned extension.
-- Custom georeferenced navigation GeoTIFF or explicitly confirmed exact-grid PNG. Source spectra are unchanged.
-- Progress reports measured work per phase and cancellation leaves existing packages intact.
-
-Current Android/iOS downloads open the MHC cube and optional navigation PNG. **Extra field layers require the next mobile reader update.** Mobile binaries and the illustrated PDF are unchanged here. The desktop in-app tour documents the new layout.
-
-Windows and Mac verification details are recorded in docs/STATUS.md. Mac is ad-hoc signed, not notarized; Windows is not Authenticode signed. Only current downloads are public.
+See docs/STATUS.md for verification and its limits.

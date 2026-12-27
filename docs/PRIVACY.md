@@ -1,6 +1,6 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated 2026.** This policy covers Android 1.5.1 from GitHub and the iOS 1.3.1 source update. Earlier store builds provide the same local package/notes workflow but may not include the coordinate-entry and optional online link-resolution feature described below.
+**Updated 2026.** This policy covers Android 1.5.2 from GitHub and the iOS 1.3.2 source/unsigned archive. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
 
 
 ## About the app
@@ -23,11 +23,11 @@ When a usable recent fix is available while creating a note, that note can also 
 
 You can turn GPS off inside the app or revoke permission in your device settings. Image viewing and spectral inspection do not require location permission. Turning location off does not erase coordinates already saved in notes or exports.
 
-## Entered coordinates and optional Google Maps links
+## Entered coordinates and optional Maps links
 
-Coordinates and full supported Google Maps pin links are interpreted locally. They do not enable phone GPS or supply georeferencing for an image. A transient target stays in the open viewer; saving a point note retains the entered target coordinate, image pixel and note text in the local notebook and any exports you choose.
+Coordinates and full supported Google Maps or Apple Maps pin links are interpreted locally. They do not enable phone GPS or supply georeferencing for an image. A transient target stays in the open viewer; saving a point note retains the entered target coordinate, image pixel and note text in the local notebook and any exports you choose.
 
-Short Maps links need a separate, optional **Resolve short link online** action. The app explains this before the request. When selected, the shared URL and ordinary connection information, including your IP address, reach Google's Maps redirect servers. A shared link can itself encode a place or identifier; only resolve a link you intend to send to Google. HypeReader does not attach your phone GPS, image files, spectra or notes. Requests use HTTPS, bounded redirects to approved Maps hosts, and no app login, advertising identifier or app cookie jar. The app does not download a Google basemap. Copying coordinates instead allows this feature to work offline. Google's processing is governed by [Google's Privacy Policy](https://policies.google.com/privacy).
+Short Maps links need a separate, optional **Resolve short link online** action. The app explains this before the request. When selected, the shared URL and ordinary connection information, including your IP address, reach the selected provider's Maps redirect servers (Apple or Google), as identified in the app. A shared link can itself encode a place or identifier; only resolve a link you intend to send to that provider. HypeReader does not attach your phone GPS, image files, spectra or notes. Requests use HTTPS, bounded redirects to approved Maps hosts, and no app login, advertising identifier or app cookie jar. The app does not download a basemap. Copying coordinates instead allows this feature to work offline. Provider processing is governed by [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/) or [Google’s Privacy Policy](https://policies.google.com/privacy), as applicable.
 
 ## Exports, file providers and backups
 

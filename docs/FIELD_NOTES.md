@@ -50,3 +50,8 @@ multi-gigabyte files to open notes and survives ordinary file moves/renames. It 
 not a full-file integrity checksum; replacing only unsampled bytes could retain
 the identifier. Repackaging/cropping usually creates a different notebook. Preserve
 original cubes and JSON backups for reproducibility. No MHC format change is made.
+
+Current GitHub apps also let you open Go to, review coordinates or a Maps pin,
+then Save point note. For the transient current target, reopen Go to and choose
+Save current target note. Entered coordinates describe a planned target, not an
+automatically recorded field visit. Phone GPS stays separate.
