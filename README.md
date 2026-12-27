@@ -5,7 +5,7 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**GitHub update — Android 1.5.2 / iOS source 1.3.2:** **Go to…** accepts coordinates or a pin link from Google Maps or Apple Maps,
+**GitHub update — Android 1.5.3 / iOS source 1.3.3:** **Go to…** accepts coordinates or a pin link from Google Maps or Apple Maps,
 shows a reviewed target, pins its pixel as reference A, and opens a point note. Image, Location
 and Spectrum controls are grouped; the cyan target stays separate from phone GPS.
 
@@ -15,16 +15,16 @@ Maps support opacity and class legends; planned features remain separate from
 field notes. Light/Dark, spectrum comparison, continuum and GPS remain available.
 
 **Compatibility:** field layers require **Android 1.5.0 or iOS 1.3.0**. Prepare
-and copy the complete folder with Packager 1.7.2. Older apps still read its cube
+and copy the complete folder with Packager 1.7.3. Older apps still read its cube
 and navigation image. Store updates may take time to appear after review.
 
 ## Downloads
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.7.2 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.2-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.7.2 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.2-macOS-arm64.zip) |
-| Mobile app | Android | 1.5.2 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.5.2.apk) |
+| Packager | Windows x64 | 1.7.3 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.3-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.7.3 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Packager-1.7.3-macOS-arm64.zip) |
+| Mobile app | Android | 1.5.3 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-Mobile-1.5.3.apk) |
 | Mobile app | iPhone / iPad | App Store | [Install on the App Store](https://apps.apple.com/app/id6850416683) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
@@ -32,9 +32,9 @@ and navigation image. Store updates may take time to appear after review.
 **Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
 **iPhone/iPad:** install from the App Store. Its release process is separate from
-the Android APK download. An [unsigned Xcode archive (1.3.2)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.3.2-UNSIGNED-device-archive.zip)
+the Android APK download. An [unsigned Xcode archive (1.3.3)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.3.3-UNSIGNED-device-archive.zip)
 is available for authorized Apple-signed local builds; that ZIP does not install
-on a phone. iOS 1.3.2 (11) includes coordinate entry and Apple Maps pins in the
+on a phone. iOS 1.3.3 (12) includes coordinate entry and Apple Maps pins in the
 updated private source and unsigned archive. The App Store binary was not changed
 by this GitHub update.
 
@@ -50,7 +50,7 @@ comparison, continuum methods, GPS, field notes and all 25 tested input imports.
 
 ## Quick tour
 
-Packager 1.7.2 follows **Source → Area → Field plan → Navigation image → Export**.
+Packager 1.7.3 follows **Source → Area → Field plan → Navigation image → Export**.
 Its eight-step tour opens and scrolls the relevant task before highlighting the
 control. Full scene stays the default, and preview generation stays optional.
 
@@ -73,7 +73,7 @@ so dimming windows cannot cover the instructions or intercept clicks.
 
 ## Go to coordinates or a Maps pin
 
-In Android **1.5.2** or iOS **1.3.2**, open a package and choose **Go to…** below the image.
+In Android **1.5.3** or iOS **1.3.3**, open a package and choose **Go to…** below the image.
 Paste decimal **latitude, longitude** in WGS84 or a supported Google Maps or Apple Maps pin link.
 Choose **Review point**, confirm the coordinates, then **Show on image**, **Use as reference (A)** or
 **Save point note…**. The cyan target is independent of the blue phone GPS marker.
@@ -92,7 +92,7 @@ or place ID without an explicit coordinate is not imported as a point.
 
 ## Maps and planned targets
 
-Prepare maps and GIS points/lines/polygons in Packager 1.7.2, then open the complete
+Prepare maps and GIS points/lines/polygons in Packager 1.7.3, then open the complete
 exported folder in Android 1.5.0 or iOS 1.3.0. Choose **Layers** to select a map,
 adjust opacity, inspect its legend or search a planned target and **View on image**.
 Targets outside the image keep their coordinates and properties. Use **Field notes**

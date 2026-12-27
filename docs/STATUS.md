@@ -2,12 +2,12 @@
 
 | Target | GitHub version | Verification |
 | --- | --- | --- |
-| Windows Packager |1.7.2| Native Windows source/GUI tests and x64 executable build passed. Embedded modules, version, truststore, fonts and licenses checked. A manual end-user EXE installation was not performed here. |
-| Mac Packager |1.7.2|128 source/GUI tests passed; one Windows-only skip. Installed frozen application resolved the real Apple short link through Allow internet in Light and Dark, requiring explicit confirmation. Ad-hoc signature verified. |
-| Android APK |1.5.2(16)|67 JVM cases:66 passed, one optional audit skipped. Native API35 emulator workflows passed for coordinates, reference A, notes, included layers, comparison, bands and tour; real Apple/Google links passed native transport tests. Existing standalone ID/certificate retained. |
-| iOS source/archive |1.3.2(11)|38 Swift core/model cases passed with live-network opt-in. Native simulator audits covered all tool sheets, Light/Dark, large text, compact/large iPhones, actual keyboard and direct reference/note actions. Unsigned Release archive built without the Debug fixture. |
+| Windows Packager |1.7.3| Native Windows source/GUI tests and x64 executable build passed. Embedded modules, version, truststore, fonts and licenses checked. A manual end-user EXE installation was not performed here. |
+| Mac Packager |1.7.3|137 source/GUI tests passed; one Windows-only skip. Installed frozen application resolved the real Apple short link through Allow internet in Light and Dark, requiring explicit confirmation. Ad-hoc signature verified. |
+| Android APK |1.5.3(17)|68 JVM cases:67 passed, one optional audit skipped. Native API35 emulator workflows passed for coordinates, reference A, notes, included layers, comparison, bands and tour; real Apple/Google links passed native transport tests. Existing standalone ID/certificate retained. |
+| iOS source/archive |1.3.3(12)|39 Swift core/model cases passed with live-network opt-in. Native simulator audits covered all tool sheets, Light/Dark, large text, compact/large iPhones, actual keyboard and direct reference/note actions. Unsigned Release archive built without the Debug fixture. |
 
-The shared map-pin fixture contains40 inputs and nine injected redirect scenarios.
+The shared map-pin fixture contains48 inputs and ten injected redirect scenarios.
 The supplied Apple short share resolves to Mission Peak through all three
 production transports. Apple uses GET and stops at headers; Google uses HEAD.
 Full supported coordinate pins work offline. Routes/camera centres/ambiguous
@@ -28,3 +28,9 @@ separate application identities. The unsigned iOS archive needs authorized Apple
 signing; it is not an installable iPhone ZIP. Source repositories remain private,
 including the synchronized iOS publisher handoff. The PDF and video are unchanged;
 use the in-app Quick tour for current controls.
+
+The final Google coordinate-path patch also resolves maps.app.goo.gl/RrrEAgfFooWE9JZp9
+to37.347274,-122.051485. It was checked through all three production transports,
+the installed Mac checkbox/confirmation workflow and six focused Android cases.
+The earlier full20-case Android UI suite and full iOS sheet audits apply to the
+unchanged interface; the final iOS patch also repeats the focused Go to checks.

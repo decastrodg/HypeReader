@@ -1,6 +1,6 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated 2026.** This policy covers Android 1.5.2 from GitHub and the iOS 1.3.2 source/unsigned archive. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
+**Updated 2026.** This policy covers Android 1.5.3 from GitHub and the iOS 1.3.3 source/unsigned archive. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
 
 
 ## About the app
