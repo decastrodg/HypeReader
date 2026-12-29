@@ -4,8 +4,8 @@
 | --- | --- | --- |
 | Windows Packager |1.7.3| Native Windows source/GUI tests and x64 executable build passed. Embedded modules, version, truststore, fonts and licenses checked. A manual end-user EXE installation was not performed here. |
 | Mac Packager |1.7.3|137 source/GUI tests passed; one Windows-only skip. Installed frozen application resolved the real Apple short link through Allow internet in Light and Dark, requiring explicit confirmation. Ad-hoc signature verified. |
-| Android APK |1.5.3(17)|68 JVM cases:67 passed, one optional audit skipped. Native API35 emulator workflows passed for coordinates, reference A, notes, included layers, comparison, bands and tour; real Apple/Google links passed native transport tests. Existing standalone ID/certificate retained. |
-| iOS source/archive |1.3.3(12)|39 Swift core/model cases passed with live-network opt-in. Native simulator audits covered all tool sheets, Light/Dark, large text, compact/large iPhones, actual keyboard and direct reference/note actions. Unsigned Release archive built without the Debug fixture. |
+| Android APK |1.5.4(18)|JVM unit tests and debug/test builds passed. 16 connected tests passed on an Android 15 emulator, covering Save point, Save A/B, notes, coordinates, comparison and tour. Existing standalone ID/certificate retained (same signing certificate as 1.5.3). |
+| iOS source/archive |1.3.4(13)|27 Swift package tests passed. Simulator UI tests passed for image tap/compare, Save point, Save A/B, note marks, maps and Go to notes; keyboard UI tests could not run because the simulator never showed the software keyboard. Touch feel not yet checked on a physical iPhone. Unsigned Release archive built. |
 
 The shared map-pin fixture contains48 inputs and ten injected redirect scenarios.
 The supplied Apple short share resolves to Mission Peak through all three
@@ -23,7 +23,7 @@ The Cuprite cube/preview, calibration, geometry and fingerprint are unchanged.
 Thirteen identical assets in both apps add a credited14-pixel buddingtonite
 reference ROI and display maps. Existing user notebooks are not bundled or erased.
 
-Android1.5.3(17) was submitted to the existing Closed testing - Alpha track; Google shows Changes in review with preliminary checks running. iOS1.3.3(12) was submitted to Apple and shows Waiting for Review, with automatic release after approval. Existing testers were preserved. These submission states do not mean the updates are already available in either store. GitHub APK and Play use
+Android1.5.3(17) was submitted to the existing Closed testing - Alpha track; Google shows Changes in review with preliminary checks running. iOS1.3.3(12) was submitted to Apple and shows Waiting for Review, with automatic release after approval. Existing testers were preserved. GitHub 1.5.4(18)/1.3.4(13) are not submitted to either store. These submission states do not mean the updates are already available in either store. GitHub APK and Play use
 separate application identities. The unsigned iOS archive needs authorized Apple
 signing; it is not an installable iPhone ZIP. Source repositories remain private,
 including the synchronized iOS publisher handoff. The PDF and video are unchanged;
