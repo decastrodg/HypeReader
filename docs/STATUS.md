@@ -23,7 +23,7 @@ The Cuprite cube/preview, calibration, geometry and fingerprint are unchanged.
 Thirteen identical assets in both apps add a credited14-pixel buddingtonite
 reference ROI and display maps. Existing user notebooks are not bundled or erased.
 
-Android1.5.3(17) was submitted to the existing Closed testing - Alpha track; Google shows Changes in review with preliminary checks running. iOS1.3.3(12) was submitted to Apple and shows Waiting for Review, with automatic release after approval. Existing testers were preserved. GitHub 1.5.4(18)/1.3.4(13) are not submitted to either store. These submission states do not mean the updates are already available in either store. GitHub APK and Play use
+Android1.5.3(17) was submitted to the existing Closed testing - Alpha track; Google shows Changes in review with preliminary checks running. iOS1.3.3(12) was submitted to Apple and shows Waiting for Review, with automatic release after approval. Existing testers were preserved. Android1.5.4(18) was submitted to Closed testing - Alpha (Changes in review), replacing 1.5.3(17). iOS1.3.3(12) was approved; iOS1.3.4(13) was submitted and shows Waiting for Review, with automatic release after approval. These submission states do not mean the updates are already available in either store. GitHub APK and Play use
 separate application identities. The unsigned iOS archive needs authorized Apple
 signing; it is not an installable iPhone ZIP. Source repositories remain private,
 including the synchronized iOS publisher handoff. The PDF and video are unchanged;

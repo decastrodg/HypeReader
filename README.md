@@ -40,11 +40,10 @@ and navigation image. Store updates may take time to appear after review.
 **iPhone/iPad:** install from the App Store. Its release process is separate from
 the Android APK download. An [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/georeferenced-cuprite-1.4.6/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
 is available for authorized Apple-signed local builds; that ZIP does not install
-on a phone. iOS 1.3.4 (13) adds the Save point flow and the improved zoom in the
-updated private source and unsigned archive. iOS1.3.3(12) has been submitted to Apple and is awaiting review. The App Store
-continues serving the approved version until the update is released. Android1.5.3(17)
-has been submitted to the existing Google Play closed test. The GitHub APK 1.5.4 (18) is already available;
-Android 1.5.4 and iOS 1.3.4 have not been submitted to either store yet.
+on a phone. iOS 1.3.4 (13) adds the Save point flow and the improved zoom. iOS 1.3.3 (12)
+was approved; iOS 1.3.4 (13) has been submitted to Apple and is awaiting review. Android 1.5.4 (18)
+has been submitted to the existing Google Play closed test and is in review. The GitHub APK 1.5.4 (18)
+is already available.
 
 
 [Installation](docs/INSTALL.md) · [Supported datasets](docs/SUPPORTED_DATA.md) · [Build status](docs/STATUS.md)
