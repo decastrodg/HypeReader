@@ -1,6 +1,6 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated 2026.** This policy covers Android1.5.3/1.5.4 and iOS1.3.3/1.3.4, including the updates submitted to their respective stores. Availability in each store depends on review and release. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
+**Updated 2026.** This policy covers Android1.5.3 to 1.6.0 and iOS1.3.3/1.3.4, including the updates submitted to their respective stores. Availability in each store depends on review and release. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
 
 
 ## About the app
