@@ -5,7 +5,13 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New in Android 1.6.1:** the same screens, wording and feedback as the iOS app; the package
+**New in Android 1.7.0:** compare three spectra at once — **A** a pinned pixel (dashed amber),
+**B** the selected pixel (solid green) and **C** a USGS library spectrum (purple). Pinning no
+longer removes the library spectrum and vice versa; **Clear A** and **Clear C** remove each one.
+The comparison CSV adds C rows with the same columns. A zoomed image can no longer be dragged
+out of its frame.
+
+**Android 1.6.1:** the same screens, wording and feedback as the iOS app; the package
 image and summary appear while the cube file opens, with each stage, its size and a seconds
 counter; the library spectrum is drawn as a thin full curve with dots at your image bands; a
 typed field note is no longer lost by an accidental tap or rotation, editing keeps its number,
@@ -45,9 +51,9 @@ and navigation image. Store updates may take time to appear after review.
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.7.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.1/HypeReader-Packager-1.7.4-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.7.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.1/HypeReader-Packager-1.7.4-macOS-arm64.zip) |
-| Mobile app | Android | 1.6.1 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.1/HypeReader-Mobile-1.6.1.apk) |
+| Packager | Windows x64 | 1.7.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/android-1.7.0/HypeReader-Packager-1.7.4-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.7.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/android-1.7.0/HypeReader-Packager-1.7.4-macOS-arm64.zip) |
+| Mobile app | Android | 1.7.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/android-1.7.0/HypeReader-Mobile-1.7.0.apk) |
 | Mobile app | iPhone / iPad | 1.3.4 (App Store) | [Install on the App Store](https://apps.apple.com/app/id6850416683) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
@@ -55,11 +61,11 @@ and navigation image. Store updates may take time to appear after review.
 **Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
 **iPhone/iPad:** install from the App Store. Its release process is separate from
-the Android APK download. An [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.1/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
+the Android APK download. An [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/android-1.7.0/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
 is available for authorized Apple-signed local builds; that ZIP does not install
 on a phone. The App Store serves iOS 1.3.4 (13). iOS 1.4.0 (14), which adds Library reference,
-has not been released yet. Android 1.6.1 (20) is available here as an APK; it installs over the
-1.5.x and 1.6.0 GitHub APKs and keeps your notes. It has not been submitted to Google Play.
+has not been released yet. Android 1.7.0 (21) is available here as an APK; it installs over the
+1.5.x and 1.6.x GitHub APKs and keeps your notes. It has not been submitted to Google Play.
 
 **Spectral library credit:** Kokaly, R.F., Clark, R.N., Swayze, G.A., et al., 2017, USGS Spectral
 Library Version 7: U.S. Geological Survey Data Series 1035, https://doi.org/10.3133/ds1035;

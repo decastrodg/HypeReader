@@ -18,14 +18,14 @@ This preview is not notarized; see [build status](STATUS.md).
 
 Requires Android 7 or newer.
 
-1. Download **HypeReader-Mobile-1.6.1.apk** on your phone.
+1. Download **HypeReader-Mobile-1.7.0.apk** on your phone.
 2. Open the downloaded file.
 3. If Android asks, allow your browser or file manager to install this app.
 4. Follow the installation prompts, then open HypeReader.
 
 ### If Android says “App not installed”
 
-The 1.6.1 APK retains the certificate used by the 1.5.0 to 1.6.0 GitHub APKs, so it installs over them and keeps your notes. If Android rejects another existing installation,
+The 1.7.0 APK retains the certificate used by the 1.5.0 to 1.6.1 GitHub APKs, so it installs over them and keeps your notes. If Android rejects another existing installation,
 report the installed version and exact message before uninstalling. Export your
 field notes as JSON and keep source packages outside app-private storage before
 any installation change that could remove local data.
@@ -62,8 +62,8 @@ Quick tour appears on first use and can be reopened with **Quick tour**. Use **B
 
 ## Check the installed Android version
 
-After installing the 1.6.1 APK, open a package: **Library reference** appears beside
-**Pin reference**. Android's app-information screen should show version **1.6.1**.
+After installing the 1.7.0 APK, open a package: **Library reference** appears beside
+**Pin reference**. Android's app-information screen should show version **1.7.0**.
 Direct APK and Google Play installations use separate application identities. If
 two icons are present, check which installation you opened. Use the same channel
 for updates to that installation; keep notes backed up through Export JSON.
