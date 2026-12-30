@@ -12,6 +12,10 @@ updating B. Library spectra support visual comparison only; they do not identify
 Radiance, temperature and top-of-atmosphere reflectance packages are refused with the reason.
 iOS 1.4.0 with Library reference has not been released yet; the App Store serves iOS 1.3.4.
 
+**New in Packager 1.7.4:** packages from Landsat 4–9, HLS, ASTER, Sentinel-2 and PACE OCI
+include the published band widths (`fwhm_nm`), which Library reference uses to resample
+spectra. Cubes are unchanged; packages from 1.7.3 still open.
+
 **Earlier — Android 1.5.4 / iOS 1.3.4:** one **Save point** button saves the
 selected pixel B, reference A, the Go to target, your GPS position, a new tapped point or a
 drawn box as a field note. **Layers** can hide note marks, and choosing a map closes the panel.
@@ -28,16 +32,16 @@ Maps support opacity and class legends; planned features remain separate from
 field notes. Light/Dark, spectrum comparison, continuum and GPS remain available.
 
 **Compatibility:** field layers require **Android 1.5.0 or iOS 1.3.0**. Prepare
-and copy the complete folder with Packager 1.7.3. Older apps still read its cube
+and copy the complete folder with Packager 1.7.4. Older apps still read its cube
 and navigation image. Store updates may take time to appear after review.
 
 ## Downloads
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.7.3 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.0/HypeReader-Packager-1.7.3-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.7.3 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.0/HypeReader-Packager-1.7.3-macOS-arm64.zip) |
-| Mobile app | Android | 1.6.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.0/HypeReader-Mobile-1.6.0.apk) |
+| Packager | Windows x64 | 1.7.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/packager-1.7.4/HypeReader-Packager-1.7.4-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.7.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/packager-1.7.4/HypeReader-Packager-1.7.4-macOS-arm64.zip) |
+| Mobile app | Android | 1.6.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/packager-1.7.4/HypeReader-Mobile-1.6.0.apk) |
 | Mobile app | iPhone / iPad | 1.3.4 (App Store) | [Install on the App Store](https://apps.apple.com/app/id6850416683) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
@@ -45,7 +49,7 @@ and navigation image. Store updates may take time to appear after review.
 **Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
 **iPhone/iPad:** install from the App Store. Its release process is separate from
-the Android APK download. An [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/android-1.6.0/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
+the Android APK download. An [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/packager-1.7.4/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
 is available for authorized Apple-signed local builds; that ZIP does not install
 on a phone. The App Store serves iOS 1.3.4 (13). iOS 1.4.0 (14), which adds Library reference,
 has not been released yet. Android 1.6.0 (19) is available here as an APK; it installs over the
@@ -67,7 +71,7 @@ comparison, continuum methods, GPS, field notes and all 25 tested input imports.
 
 ## Quick tour
 
-Packager 1.7.3 follows **Source → Area → Field plan → Navigation image → Export**.
+Packager 1.7.4 follows **Source → Area → Field plan → Navigation image → Export**.
 Its eight-step tour opens and scrolls the relevant task before highlighting the
 control. Full scene stays the default, and preview generation stays optional.
 
@@ -109,7 +113,7 @@ or place ID without an explicit coordinate is not imported as a point.
 
 ## Maps and planned targets
 
-Prepare maps and GIS points/lines/polygons in Packager 1.7.3, then open the complete
+Prepare maps and GIS points/lines/polygons in Packager 1.7.4, then open the complete
 exported folder in Android 1.5.0 or iOS 1.3.0. Choose **Layers** to select a map,
 adjust opacity, inspect its legend or search a planned target and **View on image**.
 Targets outside the image keep their coordinates and properties. Use **Field notes**
