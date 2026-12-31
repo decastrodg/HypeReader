@@ -5,7 +5,15 @@ Prepare a product with **HypeReader Packager** on your computer, then inspect pi
 spectra, compare two locations, use continuum removal, see your position on
 georeferenced imagery and save field notes on your phone.
 
-**New in Android 1.8.1:** turn on GPS, open a georeferenced package and switch on
+**New in Android 1.9.0:** **Download a scene crop** on the home screen. Pick a place on a world map
+(NASA Blue Marble imagery when online, a drawn offline map otherwise), type coordinates, paste a map
+link, use your GPS position or a saved point. Then choose a source (EMIT, AVIRIS, PACE, HLS, ASTER or
+Sentinel-2) and a scene, and the phone downloads only a small crop and opens it as a package. NASA
+sources need your own free Earthdata token; **Get a token…** shows how. **Downloaded scenes…** opens or
+deletes crops. This is the only online part of the app besides optional short-link resolution; see the
+[privacy policy](docs/PRIVACY.md).
+
+**Android 1.8.1:** turn on GPS, open a georeferenced package and switch on
 **Spectrum follows my position**: B is plotted at the pixel where you stand and updates as you walk,
 with the pixel and GPS accuracy shown below. Tapping the image stops following; an old location or a
 position outside the image pauses it.
@@ -62,9 +70,9 @@ and navigation image. Store updates may take time to appear after review.
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.7.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/android-1.8.1/HypeReader-Packager-1.7.4-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.7.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/android-1.8.1/HypeReader-Packager-1.7.4-macOS-arm64.zip) |
-| Mobile app | Android | 1.8.1 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/android-1.8.1/HypeReader-Mobile-1.8.1.apk) |
+| Packager | Windows x64 | 1.7.4 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.0/HypeReader-Packager-1.7.4-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.7.4 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.0/HypeReader-Packager-1.7.4-macOS-arm64.zip) |
+| Mobile app | Android | 1.9.0 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.0/HypeReader-Mobile-1.9.0.apk) |
 | Mobile app | iPhone / iPad | 1.3.4 (App Store) | [Install on the App Store](https://apps.apple.com/app/id6850416683) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
@@ -72,11 +80,11 @@ and navigation image. Store updates may take time to appear after review.
 **Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
 **iPhone/iPad:** install from the App Store. Its release process is separate from
-the Android APK download. An [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/android-1.8.1/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
+the Android APK download. An [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.0/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
 is available for authorized Apple-signed local builds; that ZIP does not install
-on a phone. The App Store serves iOS 1.3.4 (13). iOS 1.4.0 (17), which adds Library reference,
-is in App Store review. Android 1.8.1 (23) is available here as an APK; it installs over the
-1.5.x, 1.6.x, 1.7.0 and 1.8.0 GitHub APKs and keeps your notes. Google Play has 1.8.0; 1.8.1 has not been submitted there.
+on a phone. The App Store serves iOS 1.3.4 (13). iOS 1.5.0 (19), which adds Library reference and
+Download a scene crop, has not been released yet. Android 1.9.0 (24) is available here as an APK; it installs over the
+1.5.x to 1.8.1 GitHub APKs and keeps your notes. Google Play has 1.8.0; 1.9.0 has not been submitted there.
 
 **Spectral library credit:** Kokaly, R.F., Clark, R.N., Swayze, G.A., et al., 2017, USGS Spectral
 Library Version 7: U.S. Geological Survey Data Series 1035, https://doi.org/10.3133/ds1035;

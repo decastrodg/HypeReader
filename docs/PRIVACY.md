@@ -1,11 +1,11 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated 2026.** This policy covers Android1.5.3 to 1.8.1 and iOS1.3.3/1.3.4, including the updates submitted to their respective stores. Availability in each store depends on review and release. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution.
+**Updated 2026.** This policy covers Android 1.5.3 to 1.9.0 and iOS 1.3.3/1.3.4, including the updates submitted to their respective stores. Availability in each store depends on review and release. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution. **Download a scene crop**, described below, is available from Android 1.9.0; iOS adds it in 1.5.0.
 
 
 ## About the app
 
-HypeReader Mobile is an offline viewer for prepared hyperspectral and multispectral image packages. It lets you inspect images and spectra, use optional foreground location, and keep image-linked field notes. It is free, with no subscription, advertising or in-app purchases in this version. No account or login is required.
+HypeReader Mobile is an offline viewer for prepared hyperspectral and multispectral image packages. It lets you inspect images and spectra, use optional foreground location, keep image-linked field notes and, optionally, download a small crop of a public satellite or airborne scene. It is free, with no subscription, advertising or in-app purchases in this version. No HypeReader account is required; downloading from NASA sources needs your own free NASA Earthdata token.
 
 The HypeReader project is maintained through the [decastrodg GitHub account](https://github.com/decastrodg). Questions about the app and this policy can be raised through [HypeReader support](https://github.com/decastrodg/HypeReader/issues).
 
@@ -27,9 +27,19 @@ You can turn GPS off inside the app or revoke permission in your device settings
 
 Coordinates and full supported Google Maps or Apple Maps pin links are interpreted locally. They do not enable phone GPS or supply georeferencing for an image. A transient target stays in the open viewer; saving a point note retains the entered target coordinate, image pixel and note text in the local notebook and any exports you choose.
 
-Short Maps links need a separate, optional **Resolve short link online** action. The app explains this before the request. When selected, the shared URL and ordinary connection information, including your IP address, reach the selected provider's Maps redirect servers (Apple or Google), as identified in the app. A shared link can itself encode a place or identifier; only resolve a link you intend to send to that provider. HypeReader does not attach your phone GPS, image files, spectra or notes. Requests use HTTPS, bounded redirects to approved Maps hosts, and no app login, advertising identifier or app cookie jar. The app does not download a basemap. Copying coordinates instead allows this feature to work offline. Provider processing is governed by [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/) or [Google’s Privacy Policy](https://policies.google.com/privacy), as applicable.
+Short Maps links need a separate, optional **Resolve short link online** action. The app explains this before the request. When selected, the shared URL and ordinary connection information, including your IP address, reach the selected provider's Maps redirect servers (Apple or Google), as identified in the app. A shared link can itself encode a place or identifier; only resolve a link you intend to send to that provider. HypeReader does not attach your phone GPS, image files, spectra or notes. Requests use HTTPS, bounded redirects to approved Maps hosts, and no app login, advertising identifier or app cookie jar. Resolving a link does not download map imagery. Copying coordinates instead allows this feature to work offline. Provider processing is governed by [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/) or [Google’s Privacy Policy](https://policies.google.com/privacy), as applicable.
 
 Store privacy declarations referring to other user-generated content cover the shared Maps link used in that optional online action. Local imagery, spectra, field-note text and phone GPS are not automatically sent with it.
+
+## Optional scene download (online)
+
+Apart from the optional **Resolve short link online** action above, **Download a scene crop** is the only function that uses the internet, and it runs only when you open it. When you press **Search scenes**, the latitude and longitude you typed (or the phone position you chose to insert with **Use my position**) and the selected source are sent to NASA's Common Metadata Repository (cmr.earthdata.nasa.gov) or, for Sentinel-2, to Earth Search (earth-search.aws.element84.com). Downloading a crop then requests byte ranges of the chosen public scene file from NASA Earthdata archives (and the Amazon Web Services storage they redirect to) or from the public Sentinel-2 storage on AWS. These providers receive ordinary connection information, including your IP address. The app does not send image files you opened, spectra, notes or saved GPS fixes.
+
+NASA sources need a NASA Earthdata user token that you create on urs.earthdata.nasa.gov and paste into the app. The token is kept only in the device's secure storage (Android Keystore-protected storage; iOS Keychain, this device only), is sent only to NASA Earthdata hosts over HTTPS, and is never shown, logged, exported or sent to the developer. **Remove token** deletes it; deleting the app also removes it. NASA processes your Earthdata account and requests under the [NASA Web Privacy Policy](https://www.nasa.gov/privacy/); Earth Search and AWS process requests under their own terms.
+
+The downloaded crop is converted on the phone into an ordinary package and saved in the app's local storage, where it stays until you delete it under **Downloaded scenes** or delete the app's data. After that it opens offline like any other package.
+
+While its location map (**Pick on map…** and the small map preview) is on screen and the phone is online, the app requests satellite image tiles of the area being shown from NASA GIBS (gibs.earthdata.nasa.gov, NASA Blue Marble imagery). These requests reveal the map area you are looking at and ordinary connection information, including your IP address, to NASA; no token, account or other data is sent. Tiles are kept in the app's cache (at most 30 MB) so the map can be redrawn offline; the system may clear this cache at any time. Without a connection the map is drawn from offline Natural Earth data included in the app.
 
 ## Exports, file providers and backups
 
