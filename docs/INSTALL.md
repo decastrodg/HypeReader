@@ -34,10 +34,10 @@ any installation change that could remove local data.
 
 Install from the [App Store](https://apps.apple.com/app/id6850416683). The store
 version is managed separately from GitHub's Android APK. The App Store serves
-iOS 1.3.4; iOS 1.5.1 with Library reference and Download a scene crop has not been released yet. This Android APK release
+iOS 1.5.1, with Library reference and Download a scene crop. This Android APK release
 does not replace the iPhone binary.
 
-The optional unsigned Xcode archive on the downloads page is for a Mac with Xcode
+The optional older unsigned Xcode archive (1.3.4) on the downloads page is for a Mac with Xcode
 and authorized Apple signing. Opening that ZIP on an iPhone does not install it.
 
 ## Open your imagery

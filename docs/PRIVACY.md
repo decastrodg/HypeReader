@@ -1,6 +1,6 @@
 # HypeReader Mobile Privacy Policy
 
-**Updated 2026.** This policy covers Android 1.5.3 to 1.9.1 and iOS 1.3.3/1.3.4, including the updates submitted to their respective stores. Availability in each store depends on review and release. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution. **Download a scene crop**, described below, is available from Android 1.9.0; iOS adds it in 1.5.0.
+**Updated 2026.** This policy covers Android 1.5.3 to 1.9.1 and iOS 1.3.3 to 1.5.1, including the updates submitted to their respective stores. Availability in each store depends on review and release. Earlier store builds provide the same local package/notes workflow but may not include coordinate entry or optional online link resolution. **Download a scene crop**, described below, is available from Android 1.9.0 and iOS 1.5.1.
 
 
 ## About the app
