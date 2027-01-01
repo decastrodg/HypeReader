@@ -1,5 +1,6 @@
 # HypeReader — current downloads
 
+- Packager1.8.0 Windows/macOS: amber icon; the Mac App Store copy asks once for the scene folder inside the sandbox (in App Review). Science and the package format are unchanged.
 - Packager1.7.4 Windows/macOS: packages from Landsat 4–9, HLS, ASTER, Sentinel-2 (per spacecraft) and PACE OCI include published band widths (`fwhm_nm`) from USGS, NASA JPL, ESA and NASA PACE. Cubes are unchanged; 1.7.3 packages still open.
 - iOS1.5.1(20), App Store: Library reference, three-spectra comparison, Spectrum follows my position and Download a scene crop (Standard/Large crops, world map, saved points, Downloaded scenes, Earthdata token in the Keychain), image directly above the spectrum; same strings and order as Android 1.9.1.
 - Android1.9.1(25): LOCATION above the image (image directly above the spectrum); Download location help like Go to, parser messages for links, optional short-link resolution; Standard (256) / Large (1024) crops for HLS L30/S30, ASTER, Sentinel-2 (Large needs ~120 MB); crop-not-whole-scene notice with Get HypeReader Packager… link. Same Android certificate as 1.9.0.

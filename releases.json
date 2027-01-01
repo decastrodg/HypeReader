@@ -5,27 +5,27 @@
   "current_tag": "android-1.9.1",
   "assets": [
     {
-      "asset": "HypeReader-Packager-1.7.4-Windows-x64.exe",
+      "asset": "HypeReader-Packager-1.8.0-Windows-x64.exe",
       "platform": "Windows x64",
-      "version": "1.7.4",
+      "version": "1.8.0",
       "kind": "executable",
       "group": "current",
       "tag": "android-1.9.1",
-      "bytes": 89570816,
-      "sha256": "312afee816c19797986c2e4e4a8238cfa0948a6945796cca71c80c35d16e8a13",
-      "status": "Published band widths (fwhm_nm) for Landsat 4-9, HLS, ASTER, Sentinel-2 and PACE OCI. Windows GitHub Actions source tests and x64 build passed; embedded modules match source and version 1.7.4. Not run by hand on a Windows PC.",
+      "bytes": 89585152,
+      "sha256": "c34d0a29b6114067dc2498d719ae24dc1d94ecba9a83dab0ee0d3febded5697d",
+      "status": "Amber icon; Mac App Store preparation (science and package format unchanged). Windows GitHub Actions source checks and x64 build passed; embedded modules and icon match source and version 1.8.0. Not run by hand on a Windows PC.",
       "installable_iphone_file": false
     },
     {
-      "asset": "HypeReader-Packager-1.7.4-macOS-arm64.zip",
+      "asset": "HypeReader-Packager-1.8.0-macOS-arm64.zip",
       "platform": "macOS ARM64",
-      "version": "1.7.4",
+      "version": "1.8.0",
       "kind": "application_zip",
       "group": "current",
       "tag": "android-1.9.1",
-      "bytes": 72841907,
-      "sha256": "82b43b10258f36b59f03cf5fde0bcc59411c1aeee8faa9b2e5821fd831e6b449",
-      "status": "Published band widths (fwhm_nm) for Landsat 4-9, HLS, ASTER, Sentinel-2 and PACE OCI. 118 Mac source tests passed; frozen app imports and band-width check passed, app opens; ad-hoc signature verified.",
+      "bytes": 73171094,
+      "sha256": "3d93eceaf2dab3418f1d183752febba76787cfe24e67084b73d4ce8edbe7a3b8",
+      "status": "Amber icon; Mac App Store preparation (science and package format unchanged). 147 Mac source tests passed; frozen app imports passed; ad-hoc signature verified.",
       "installable_iphone_file": false
     },
     {
