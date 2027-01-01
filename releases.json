@@ -11,9 +11,9 @@
       "kind": "executable",
       "group": "current",
       "tag": "android-1.9.1",
-      "bytes": 89585152,
-      "sha256": "c34d0a29b6114067dc2498d719ae24dc1d94ecba9a83dab0ee0d3febded5697d",
-      "status": "Amber icon; Mac App Store preparation (science and package format unchanged). Windows GitHub Actions source checks and x64 build passed; embedded modules and icon match source and version 1.8.0. Not run by hand on a Windows PC.",
+      "bytes": 89650688,
+      "sha256": "810eb035a32d9505f82b9efcb1745cefbb855236bc86371e5e8d2fd9c037ef11",
+      "status": "Amber icon in the EXE and window; Mac App Store preparation (science and package format unchanged). Windows GitHub Actions source checks and x64 build passed. Opened on Windows 11 (ARM64, x64 emulation); a Landsat test crop packaged with byte-identical cube and preview to macOS.",
       "installable_iphone_file": false
     },
     {
