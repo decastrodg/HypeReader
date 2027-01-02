@@ -9,7 +9,12 @@ georeferenced imagery and save field notes on your phone.
 Library reference, three-spectra comparison, Spectrum follows my position and **Download a scene crop**
 with Standard and Large crops, with the image directly above the spectrum.
 
-**New in Android 1.9.1:** the location buttons now sit above the image, so the image is directly
+**New in Android 1.9.2:** Download a scene has its own **Quick tour**, and step 2 is now **Sensor**.
+The point you searched is kept in the package as a **Download point** layer, with its pixel selected as B
+when the crop opens. In Go to, **Show on image** now selects the target pixel as B, ready for **Pin reference**.
+With GPS on, the image and spectrum no longer jump while your position updates.
+
+**Android 1.9.1:** the location buttons now sit above the image, so the image is directly
 above the spectrum. In Download a scene, the location field explains what it accepts and resolves short
 Maps links; HLS, ASTER and Sentinel-2 offer a **Large** crop (1024 × 1024, about 16 times more data);
 and step 4 says it downloads a crop, with a link to the Packager for whole scenes.
@@ -81,9 +86,9 @@ and navigation image. Store updates may take time to appear after review.
 
 | Software | Platform | Version | Download |
 | --- | --- | --- | --- |
-| Packager | Windows x64 | 1.8.0 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.1/HypeReader-Packager-1.8.0-Windows-x64.exe) |
-| Packager | macOS ARM64 | 1.8.0 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.1/HypeReader-Packager-1.8.0-macOS-arm64.zip) |
-| Mobile app | Android | 1.9.1 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.1/HypeReader-Mobile-1.9.1.apk) |
+| Packager | Windows x64 | 1.8.0 | [Download for Windows](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.2/HypeReader-Packager-1.8.0-Windows-x64.exe) |
+| Packager | macOS ARM64 | 1.8.0 | [Download for Mac](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.2/HypeReader-Packager-1.8.0-macOS-arm64.zip) |
+| Mobile app | Android | 1.9.2 | [Download for Android](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.2/HypeReader-Mobile-1.9.2.apk) |
 | Mobile app | iPhone / iPad | 1.5.1 (App Store) | [Install on the App Store](https://apps.apple.com/app/id6850416683) |
 
 **Android:** open the downloaded APK on your phone and follow the installation prompts.
@@ -91,11 +96,11 @@ and navigation image. Store updates may take time to appear after review.
 **Mac:** extract the ZIP and open HypeReader Packager. Requires Apple Silicon and macOS 15+.
 
 **iPhone/iPad:** install from the App Store. Its release process is separate from
-the Android APK download. An older [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.1/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
+the Android APK download. An older [unsigned Xcode archive (1.3.4)](https://github.com/decastrodg/HypeReader/releases/download/android-1.9.2/HypeReader-iOS-1.3.4-UNSIGNED-device-archive.zip)
 is available for authorized Apple-signed local builds; that ZIP does not install
 on a phone. The App Store serves iOS 1.5.1 (20), which adds Library reference and
-Download a scene crop. Android 1.9.1 (25) is available here as an APK; it installs over the
-1.5.x to 1.9.0 GitHub APKs and keeps your notes. Google Play closed testing (Alpha) has 1.9.1.
+Download a scene crop. Android 1.9.2 (26) is available here as an APK; it installs over the
+1.5.x to 1.9.1 GitHub APKs and keeps your notes. Google Play closed testing (Alpha) has 1.9.1; 1.9.2 is in review there.
 
 **Spectral library credit:** Kokaly, R.F., Clark, R.N., Swayze, G.A., et al., 2017, USGS Spectral
 Library Version 7: U.S. Geological Survey Data Series 1035, https://doi.org/10.3133/ds1035;
